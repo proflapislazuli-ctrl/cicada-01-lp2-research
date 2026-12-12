@@ -1,0 +1,9 @@
+Primemirp: A prime formed by joining a prime and its emirp around a shared middle digit
+Start with a prime number (for example, 113).
+Reverse its digits to get an emirp—a prime number whose reversal is also prime (311).
+Glue them together sharing the middle digit (113 + 11 → 11311) and check if the result is prime.
+M — 10:20 PM
+Hmm. Sum of the digits equal to 29
+https://media.discordapp.net/attachments/572332464643506186/1581276938914369566/Screenshot_2026-12-12_154847.png?ex=6b1e8668&is=6b1d34e8&hm=f4318b85eefed00ba989c969573d3b9666aac7f106255974208be58cad0f4b42&format=webp&quality=lossless&width=532&height=640
+A Carmichael number is a composite number that behaves like a prime number under Fermat's primality test.
+could composite numbers act like prime numbers in liber primus?
