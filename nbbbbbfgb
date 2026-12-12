@@ -1,0 +1,180 @@
+These are the amount of runes within each line on page 0-2 
+
+In total there are 33 lines 
+
+NUMBERS OF RUNES IN EACH LINE
+
+20,23,19,22,24,21,21,23,23,20,23,23,24,23,23,21,23,23,22,21,21,21,21,23,21,24,22,25,23,21,24,22,19. (33 lines )
+
+
+
+
+We will now find the closest primes to these numbers above and its Proximetry between them 
+
+Example : 20 closest prime would be 19 ( so the space between them would be 1 )
+
+9 closest prime would either be 7 or 11 ( so the space between them would be 2 ) 
+
+
+so now we will take closest prime prox from the number of runes with each line from the sequence above 
+
+1,0,0,1,1,2,2,0,0,1,0,0,1,0,0,2,0,0,1,2,2,2,2,0,2,1,1,2,0,2,1,1,0
+
+we then apply the same method to these numbers as we did with the total amount of runes within each line except this time we treat 1 as a prime ( Since Euler totient is said to be  sacred , I treated Euler Leonard theory  surrounding  1 as  being prime number  )
+
+
+Apply prime prox Methods again to the seqeunce
+1,0,0,1,1,2,2,0,0,1,0,0,1,0,0,2,0,0,1,2,2,2,2,0,2,1,1,2,0,2,1,1,0
+
+
+Bears the sequence 
+
+011000011011011011000001000010001 
+Masked Mennace
+OP
+ — 7/31/26, 2:23 PM
+Now what we will do is extract all prime positions up to 33 using prime index of gematria within the above sequence 
+
+
+1,2,3,5,7,11,13,17,19,23,29,31
+
+
+
+011001010010= Value 1618( Golden Ratio 1.168
+ 
+whether we leave the zero infront or take it away it will give us the exact same value  but for now we will get rid of it (Shed the circumference) 
+that leaves us with 
+
+11001010010( 11 digits)
+
+now in Cryptography there is something called the Fibonacci parity where the even  numbers are treated as 0 and the odd numbers is treated as 1 
+
+if we take the first 11 numbers of the fib sequence the same way we took the first 11 primes used to extract the binary sequence that have us the number 1618(1.618 ) this is the outcome..
+
+
+first 11 fib numbers  without the 0 (Shed circumerference )
+
+1,1,2,3,5,8,13,21,34,55,89
+
+Apply the Parity method of turning even to( 0) and odd to( 1)
+
+11011011011
+Decimal value =(1755)
+
+if we take 1618 -1755 we get 137 
+
+Now if we subtract the first Fibonacci  Parity binary numbers from the sequence that have us 1618 ,
+
+ 11001010010
+ 11011011011
+
+= 00010001001 
+shed the circumference (leading zeros )
+
+(10001001)
+
+ in binary we get the value 137(prime ) again 
+
+
+Instead if we add the Fibonacci parity to the binary sequence we get 
+
+110100101101 
+
+decimal ( 3373) a prime number aswell as an EMIRP
+
+ "137 is constant throughout 
+
+Here's a couple of facts
+
+-FUN FACT  137° is the angle of the golden ration (1.618)
+
+-FUN FACT ( The number 137 is the 33rd prime number)
+
+-FUN FACT ( first 7 digits of golden ratio is 1,618033( remove the 8 we get 1,6(1033)
+
+-FUN FACT 
+if we extend the gold ration to  1.618033  and multiply it by 137  (1,618033x137)=221.67
+we get 221,67 
+-67 in gematria primus Is attached to the letter E
+-If we change the 67 to E we get 
+221E
+-221E in unicode is inifinty/mobius symbol )
+
+if you search importance of the number  137 you find some interesting information in regards to maths and physics ect 
+
+Anyways moving on... 
+I am currently working on a idea for a running key sequence using this  method that could possibly  help in shifting the runes or atleast give us an idea on how it should be shift them 
+Masked Mennace
+OP
+ — 7/31/26, 2:30 PM
+I have a few number sequences that I'm running on the runes to see if it yields anything of worth
+I will update this in a week or 2 as I am very busy throughout the week
+Masked Mennace
+OP
+ — 7/31/26, 2:46 PM
+SIDE NOTE  EXTRAS
+---------------------;
+if we take the prox sequence from the amount of runes in each 33 lines line 
+
+20,23,19,22,24,21,21,23,23,20,23,23,24,23,23,21,23,23,22,21,21,21,21,23,21,24,22,25,23,21,24,22,19. (33 lines )
+
+find the closest prime prox.
+
+1,0,0,1,1,2,2,0,0,1,0,0,1,0,0,2,0,0,1,2,2,2,2,0,2,1,1,2,0,2,1,1,0
+
+and  extract the prime numbers positions from( 1 being prime aswell) 1-33 
+
+
+we get 
+100120101201
+
+find the close prox of these numbers treating 1 as prime we get 
+
+011001010010
+
+
+we get the result same result 1618  except if we remove the zero in the front and back we get 
+
+809 (prime )
+
+809x2 is exactly 1618 
+
+011001010010
+
+a easier method for those that want to try it out.
+
+------------------------+
+
+------------------------ 
+Masked Mennace
+OP
+ — 8/4/26, 10:15 AM
+update coming soon guys , @dust
+Masked Mennace
+OP
+ — 8/4/26, 10:22 AM
+so you guys know how I found the 3373 Emirp right ?? 
+
+well when you  find the square for Emirp 3373 you get 11,377,129 
+
+(137) reveals itself again to us for the 3rd time through these numbers sequences )
+
+1(137)7129
+8 digits long 
+
+add them up you get 31 
+
+31 maps to "I" in the gematria primus ( I is the voice of the circumference )
+
+
+I'm just thinking if I should run Fibonacci sequence with these numbers or just a standard prime sequence ) 
+https://media.discordapp.net/attachments/1532611904088969307/1534001898028273684/Screenshot_20260804_025544.jpg?ex=6b1e95d8&is=6b1d4458&hm=0279378f635a1e2d32057a397df2c82ead56a972b674e7d85a4a25eb351c0ecf&format=webp&width=1024&height=634
+Masked Mennace
+OP
+ — 8/4/26, 10:59 AM
+https://media.discordapp.net/attachments/1532611904088969307/1534010284945965248/Screenshot_20260804_031640.jpg?ex=6b1df4e8&is=6b1ca368&hm=0c4c1187ee6e3981fa045634eedfe9d9147f22f4a372d2098e9529605c67dc1c&format=webp&width=1024&height=662
+so 3373 is a emirp prime aswell as its factors are primes
+Masked Mennace
+OP
+ — 8/4/26, 10:17 PM
+337 or reversed (733 )is the GP value of the word "COMPASS"which is a emirp too

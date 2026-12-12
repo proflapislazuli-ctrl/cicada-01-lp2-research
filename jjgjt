@@ -1,0 +1,127 @@
+possible hint/s
+OH
+OP
+ — 9/16/26, 1:10 AM
+At the risk of adding to the apophenia pile, I wanted to share a neat numerical alignment between the 2016 hint and Page 32, which both have the tree
+2016 hint image (563 x 569 dimensions) matches P32's top-row (563) and
+left-column (569) GP sums
+The 1,136-byte OutGuess payload matches the 5x5 subgrid circumference
+sum (G = 1,136)
+ 
+Image
+OH
+OP
+ — 9/16/26, 1:12 AM
+there are other weird numerical 'coincidences' but I dont want to go insane
+95111 — 9/16/26, 1:12 AM
+Oh I didn't know about the gp sum one, that's interesting
+heck — 9/16/26, 2:00 AM
+Nice find! Confirmed this. 
+
+There are two other pages that can be arranged as a square as attached. (My page numbering is just a bit off, so related pages attached).
+Image
+Image
+Image
+Fib — 9/16/26, 2:18 AM
+Pages 54-55 can also be a square. 8x8 for the words=64 (Less the Red runes)
+Alex — 9/16/26, 2:57 AM
+Not just squares, cubes too.
+heck — 9/16/26, 5:45 PM
+What others do you have?
+95111 — 9/16/26, 6:47 PM
+Not directly related to LP but this one actually nearly made me go insane
+⁠general-solving⁠
+Sven — 9/18/26, 3:06 AM
+very interesting find! Especially since "Law" can be found in (imo) one of the most interesting LP1 pages. I will play around with some ideas and maybe look for the word "being".
+Image
+OH
+OP
+ — 9/18/26, 3:20 AM
+Even better 563 x 569 happen in P31 and P30 as well, in 11x11 similar manner. I havent organized it well yet but it's definitely not coincidental
+OH
+ changed the post title: possible hint/s — 9/18/26, 10:53 AM
+OH
+OP
+ — 9/20/26, 12:16 AM
+if you align DJUBEI and subtract the GP values mod 29, the difference spells TRUTH
+Image
+Jrock — 9/20/26, 8:43 PM
+They just put that 5x5 grid there to mess with us and make us think about the concept of empty space, kind of like a blank canvas in a museum. 
+
+We need to stop looking at the matrix and the math formulas and just look at the overall artistic aesthetic of the page. The numbers don't matter, it's all about how the page makes you feel.
+alchemy — 9/20/26, 9:03 PM
+have u not seen how the liber primus pages were solved
+OH
+OP
+ — 9/20/26, 9:11 PM
+I don't get it. How does that help
+Alex — 9/20/26, 9:16 PM
+Wow you are right, i felt like a cicada then the words just started rearranging themselves into the most divine text i have ever read on my screen! Its solved everyone!
+tz18 — 9/22/26, 3:57 AM
+this seems actually progressive
+tz18 — 9/22/26, 3:58 AM
+@⌈℻⌋ ᖰᚙHorseTzuᚙᖳ @hcaltrom
+⌈℻⌋ ᖰᚙHorseTzuᚙᖳ — 9/22/26, 3:58 AM
+Huh?
+That’s interesting
+Xeno — 9/22/26, 4:03 AM
+Yeah
+⌈℻⌋ ᛞᚱᚩᛈᚠᛚᚢᛉ [DCPH],  — 9/22/26, 4:06 AM
+ffffff
+95111 — 9/22/26, 4:07 AM
+I wonder if this can somehow be linked to this whole "Find xyz" / "Discover xyz" in of the solved pages ⁠unknown-channel 
+⌈℻⌋ ᛞᚱᚩᛈᚠᛚᚢᛉ [DCPH],  — 9/22/26, 4:07 AM
+True. The surrounding ciphertext doesnt make much sense tho :/ I ran into that problem when I found that page 4's don't crib had consecutive prime streams
+95111 — 9/22/26, 4:08 AM
+Because there is also "DISCOVER TRUTH INSIDE" and "FIND YOUR TRUTH" etc within the solved pages
+⌈℻⌋ ᛞᚱᚩᛈᚠᛚᚢᛉ [DCPH],  — 9/22/26, 4:10 AM
+Truth djubei being a marker of a sliding text could be a thing, like windowed gp subtraction as one whole mechanism and the literal "find truth" being a wheres Waldo instruction
+Find truth = alignment
+hcaltrom — 9/22/26, 4:16 AM
+yeah - this is exactly the LP difficulty: multiple observations can be numerically correct, genuinely intriguing, and still leave us with ten incompatible explanations :slight_smile:
+for me, at leats, i tend to use this next :
+after i made  this observation, is there a next action that becomes better specified than it was before?
+hcaltrom — 9/22/26, 4:29 AM
+DISCOVER TRUTH INSIDE YOURSELF...
+FOLLOW YOUR TRUTH...
+FIND YOUR TRUTH...
+⌈℻⌋ ᛞᚱᚩᛈᚠᛚᚢᛉ [DCPH],  — 9/22/26, 4:31 AM
+FIND YOUR TRUTH :white_check_mark:️
+FOLLOW YOUR TRUTH :question:️<-we are here if this is actually anything :tea:
+hcaltrom — 9/22/26, 4:51 AM
+iirc the distance between the two djubei is 4*1597 
+1597 a fibonacci prime  with indices 
+ Prime_251 and Fibonacci_17 
+95111 — 9/22/26, 5:11 AM
+I thought it was 6395 last time I looked it up, but I haven't in a while, need to check again
+yours would at least be much more elegant haha
+tz18 — 9/22/26, 5:18 AM
+how does it line up to word boundaries
+hcaltrom — 9/22/26, 5:20 AM
+i mean the runes that are strictly between the end of the first copy and the start of the second
+so we are both right
+(also i include the _AE ) which most other people leave out - but i need that AE  in most of my theories
+95111 — 9/22/26, 5:23 AM
+Ohh that makes sense, thanks for explaining!
+hcaltrom — 9/22/26, 5:28 AM
+yeah - this is a prime place to look i feel 
+been my favorite part of the book for a few years now 
+hcaltrom — 9/22/26, 5:51 AM
+... F | DJU | BEI | AE F | P | AE P TH | R * M L C | ...
+the * is the exact mid point of the book iirc
+I try to create sheets like this older one where i try and layout all things like thsi to see what i can see 
+https://docs.google.com/spreadsheets/d/1nOBB3THLP0EMq73til0OCRFtuHit7eTS659Qz1HBE10/edit?gid=0#gid=0 
+Google Docs
+27.jpg
+Image
+Image failed to load.
+
+it would be great  if we can work on an verified  version
+thing is you get so many points to label
+95111 — 9/22/26, 5:54 AM
+that's sick, do you have a link collection anywhere of all of your sheets?
+https://media.discordapp.net/attachments/1549444826653659156/1549444826913574913/image.png?ex=6b1e13b2&is=6b1cc232&hm=1f5c1c0271ca4f1bef5cd9c441bcc0cf36c84925dadf5d3ff9df379a8dd4a980&format=webp&quality=lossless&width=473&height=640
+https://media.discordapp.net/attachments/1549444826653659156/1549457289751035984/image0.jpg?ex=6b1e1f4d&is=6b1ccdcd&hm=31b5d2217fda49025312fc1105bff8b30efc6c89a4f63c581a60155a32b8483d&format=webp
+https://media.discordapp.net/attachments/1549444826653659156/1549457290510209044/Pg4.webp?ex=6b1e1f4d&is=6b1ccdcd&hm=fa74d93b55d668664aef4cbdcb32fda21e44e24d765c2b39ed945a8554070482&format=webp&width=341&height=512
+https://media.discordapp.net/attachments/1549444826653659156/1549457290938032219/Screenshot_2026-09-16-00-23-53-68_e5d3893ac03954c6bb675ef2555b879b.jpg?ex=6b1e1f4d&is=6b1ccdcd&hm=102a5957dcf82e219ff2018422fa4f5d97401415c7bb1252298b4f63bc043ecf&format=webp&width=347&height=512
+https://media.discordapp.net/attachments/1549444826653659156/1550880674326781992/sub_29.png?ex=6b1e06ee&is=6b1cb56e&hm=058d93a1735a60317ef44075d88dbfbfaa539b5e1c12fceefaacdb2ef312b3db&format=webp&quality=losslessgf

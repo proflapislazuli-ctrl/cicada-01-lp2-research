@@ -1,0 +1,76 @@
+kastle13 — 6/16/24, 2:59 PM
+2 days...
+tz18 — 6/16/24, 2:59 PM
+cool cool
+kastle13 — 6/16/24, 2:59 PM
+3 if you count wiki hunting
+tz18 — 6/16/24, 3:00 PM
+monoalphabetic excludes vigenere
+which was used before
+so I dunno how exotic you're thinking
+kastle13 — 6/16/24, 3:01 PM
+Well, monoalphabetic + transposition can do a lot.  Route cipher I would consider exotic transposition
+And we're probably talking something more complicated here than monoalphabetic... maybe
+tz18 — 6/16/24, 3:03 PM
+yeah
+route cipher fits the clues we've been given
+CicadaBot
+APP
+ — 6/16/24, 3:03 PM
+Cookie collected by @tz18
+kastle13 — 6/16/24, 3:03 PM
+idk.  Just trying to spread my thoughts
+CicadaBot
+APP
+ — 6/16/24, 3:03 PM
+Milk collected by @kastle13
+tz18 — 6/16/24, 3:04 PM
+specifically the "road, way, directions" 2016 clue
+kastle13 — 6/16/24, 3:04 PM
+Yeah.  idk... maybe that's just pointing to route cipher, but I think it's deeper in some way
+tz18 — 6/16/24, 3:05 PM
+and to lesser degree the "beware false paths" in the  2017 message
+maybe it's like the room in stalker
+you can't get to it by walking straight for it
+kastle13 — 6/16/24, 3:05 PM
+Mhm, for sure
+Well, I'm going to try implementing totient next... I need to have it.  I think maybe the mobius matrix represents a totient stream, so I'm going to work towards that, and try to join it up with the signposts ciphertext
+tz18 — 6/16/24, 3:08 PM
+ok, try it!
+I think keep in mind that square was not totient, but fibonacci
+and 2016 message also contained fibonacci gp sums
+kastle13 — 6/16/24, 3:09 PM
+Hmm.  fair point
+acabadabra — 6/16/24, 5:41 PM
+transposition doesn't affect IoC, so monoalphabetic plus transposition is highly unlikely
+igloo party — 6/16/24, 9:10 PM
+I think an encryption of transposition, Vigenere, custom alphabet autokey explains everything we have and uses most clues.
+kastle13 — 6/17/24, 1:10 AM
+Agreed. From last night I think the spiral matrix was used to transform the plaintext, either after or before transposition. Which would break IOC I think 
+Same letter would be manipulated differently all the time. Would look like viginere with large key
+kastle13 — 6/17/24, 12:24 PM
+Sadly not working out so far.  I am probably not decrypting the transformed ciphertext with the right method (I tried out just adding or subtracting the mobius value from the GP index of the ciphertext rune, gibberish).  I think decrypt then un-spiral makes the most sense... if I was encrypting this way, I think I would form blocks, spiral, then encrypt.  I tried it the other way around too and it's still gibberish.
+For those curious... here's my most current attempt at the first six lines of page 0:
+--- Raw ciphertext blocks ---
+SHEO GMIAF SYENG CKTHJG AEFJOE ONTHN EWBA SOEEOI
+NGUNAE GITHH BNIAP BNEOJ THANGY XBDP EIAFX GFSP
+TFPU NGYNGX IAYHB UGOP NGAETHI AEHXTH PGYF NGCKJTH
+AMING IIAYH EOTHAE IAXYE UNGCKF NEOTHJ ITHTHP YNGEAY
+-----------------------------
+Result (subtract Mobius / spiral value from rune's GP index, then reverse spiral transposition):
+UGHW HUTM WAOM WNTHU OEEOE SLNU AEONGU THEOGTH
+OTHEAP HBHTH XGEAA EOGNM HNGENG EONJEO FCKAEX HBEAEA
+SEAOT GTHLO SISF OEAEBR OENTHW THOESS TWXB NGNGSS
+ITHOENG DSXG GRAER PSIAE THWLS LIFW EIIG CKPLM
+tz18 — 6/17/24, 1:23 PM
+Ok so you have applied a transformation and you have a result
+Your result is not an obviously correct plaintext
+So how can we say whether this result is close, or closer, to the plaintext?
+How can we tell an approach that is "on the right track" from an approach that is "way off"
+how can we tell if this is "the right direction"
+tz18 — 6/17/24, 2:13 PM
+in other words, what is the gradient
+Mae — 6/23/24, 11:27 AM
+what indeed?
+sorry just popping in to see how everything's going.  I like @tz18 's question here.
+Perhaps something like increased closeness to English (Runeglish)? don't some of the other algorithms for solving ciphers use a gradient like that?

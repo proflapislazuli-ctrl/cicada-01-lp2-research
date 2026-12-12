@@ -1,0 +1,360 @@
+STERN BROCOT TREE/CALKIN WILK TREE
+Zaveon Carlio
+OP
+ — 12/1/26, 2:09 PM
+I was looking at page 40 and while doing some research I stumbled upon something called the 
+
+STERN  BROCOT TREE 
+CALKIN-WILF TREE 
+
+-Both of these trees are families for fractions
+
+------What they share----
+
+• They start at 1/1 at the top.
+• Every fraction goes left or right, so a path is just L and R.
+• Every fraction appears exactly once. There are no repeats.
+• Every fraction is in its simplest form (like 1/2, never 2/4).
+• The tree never ends. It goes on forever.
+• Fractions on the left are smaller than 1, and fractions on the right are bigger than 1.
+
+-------The special link----------
+
+• A path in one tree, read backwards, gives the same fraction in the other tree.
+
+--------The Connection---------
+
+On page 40 when looking at the spirals  and the direction it spirals in from top to bottom (based which spiral comes first ) we get this sequence LLRRRRLR 
+Image
+Zaveon Carlio
+OP
+ — 12/1/26, 2:10 PM
+if we apply this sequence to brocot tree based on its  Methods we get this
+Image
+If you look at the Stern -Brocot tree final fraction  outcome it lands exactly on 14/31 (very close to the 13/31 Binary for sequence )
+
+-if we devise every step by Euclid 
+   ◦ 31 ÷ 14 = 2 remainder 3
+   ◦ 14 ÷ 3 = 4 remainder 2
+   ◦ 3 ÷ 2 = 1 remainder 1
+   ◦ 2 ÷ 1 = 2 remainder 0
+.Quotients: 2, 4, 1, 2, which is the continued fraction [0; 2, 4, 1, 2].
+
+Now if we map these numbers values to the GP table it could be read as (TH-R-U-TH)
+
+we can do the same for the right side but the values would only be mirrored  if the  reversed sequence or  LLRRRRLR being RLRRRRLL  is applied to the  Calkin-Wilk tree
+
+they  would read the same way with the same Values ...
+Image
+--------Cricle Dots------------
+
+As you all know , the circles dots on the tree the left side and right sides gives us a unique mirror fraction of exactly 13/31
+
+if we find the Sequences for these fractions
+Image
+Our sequence pattern is LLRRLRL and reversed is LRLRRLL
+
+
+-when we apply Euclid division to this fraction
+
+Euclid's equations for 13/31:
+
+• 31 = 2 × 13 + 5
+• 13 = 2 × 5 + 3
+• 5 = 1 × 3 + 2
+• 3 = 1 × 2 + 1
+• 2 = 2 × 1 + 0
+
+The numbers multiplying are the quotients: 2, 2, 1, 1, 2. The last remainder before 0 is 1
+
+we have a small  mirror of 22112 
+
+
+
+if we map this to the GP table it gives us TH-TH-U-U-TH which doesn't really give us any good words to be exact however if we view the binary on the tree in a clockwise rotation we get a  fraction  of 22/31
+
+
+
+22/31 
+Image
+When we apply Euclid's division to this we get 
+
+   ◦ 31 ÷ 14 = 2 remainder 3
+   ◦ 14 ÷ 3 = 4 remainder 2
+   ◦ 3 ÷ 2 = 1 remainder 1
+   ◦ 2 ÷ 1 = 2 remainder 0
+Quotients: 2, 4, 1, 2, which is the continued fraction [0; 1 2, 2, 4] 
+
+U-TH-TH -R which is jumbled up version of TH-R-U-TH ..
+----------------------
+#Extra details#
+
+if we take the fraction of 22/31 and put it together as one number we get 
+2231 (2+2+3+1=8)
+
+if we take the 8 spirals and apply them in grouping of 1-3-2-2  the reverse of 2231 based on their spiral rotations and turn them into bianry we get 
+
+L LRR RR LR 
+
+0|011|11|01 = 0331 
+
+when we rearrange these numbers to spell out 1033 or 3301 
+
+we get this
+
+ 01|0|011|11=1033 ( 2132)= decimal 79 hex (4F) LR/L/LRR/RR
+
+011|11|0|01 = 3301 (3212)= decimal 121 (hex 79) LRR/RR/L/LR
+
+4F79 ( Hex combined )  1033/3301
+ 
+
+4F79 = 0100 1111 01111001 in binary
+
+
+
+Without the leading zero that's 100111101111001, which is 20345 in decimal.
+
+If you read it as a Calkin-Wilf position, 
+
+Drop the leading 1 and read the rest with 0 = L and 1 = R: 00111101111001 gives LLRRRRLRRRRLLR. 
+
+The first eight moves, LLRRRRLR, are exactly the spiral path of the tree on the left of the artwork on page 40 
+
+
+
+
+
+
+---------THEORY ----
+-Now these results are still to be analysed  ,and I feel that there is still more that needs to be investigated in regards to this Theory 
+
+I have a theory that either  TH-R-U-TH with the fraction of 14/31 and its prime values found in the GP table 
+
+ conjoined with the directional key of 13/31 which is  RRLLRLR / RLRLLRR needs to work together in order to shift these runes , the method applied might be vice versa too with the GP values of 13/31 go values used along side the Directional sequence of 14/31
+
+but that's still under investigation aswell 
+
+
+if anyone has anything to add to this idea or might have found something that I have missed please feel free to challenge it as it might speed up the process . 
+Zaveon Carlio
+OP
+ — 12/1/26, 2:21 PM
+https://www.sciencedirect.com/science/article/pii/S019566981000048X
+
+ here's a link read up of the two trees and their comparisons
+Zaveon Carlio
+OP
+ — 12/1/26, 3:12 PM
+more links and pics
+https://en.wikipedia.org/wiki/Calkin–Wilf_tree
+Calkin–Wilf tree
+In number theory, the Calkin–Wilf tree is a tree in which the vertices correspond one-to-one to the positive rational numbers. The tree is rooted at the number 1, and any rational number q expressed in simplest terms as the fraction ⁠a/b⁠ has as its two children the numbers ⁠1/1+1/q⁠ = ⁠a/a + b⁠ and q + 1 = ⁠a + b/b⁠. Every positive rational numbe…
+Image
+Image
+Image
+Image
+Zaveon Carlio
+ changed the post title: STERN BROCOT TREE/CALKIN WILK TREE — 12/1/26, 4:31 PM
+MrMorningstar — 12/1/26, 5:54 PM
+Looks an awful lot like it could take the shape of a cicadas wings. Interesting if nothing else.
+Zaveon Carlio
+OP
+ — 12/2/26, 1:11 AM
+well I'm not really looking at the pattern works of the tree itself , actually trying to find a way I can use the information discovered as a way forward to shift these runes
+I'm more confident with the fractions 14/31 and 22/31 than with 13/31 for some reason
+but in a way it does kinda look like cicada wings
+Zaveon Carlio
+OP
+ — 12/2/26, 1:37 AM
+also another update but may be reaching is 
+
+
+The spirals LLRRRRLR and RLRRRRLL after running them through both trees gives fractions 14/31 and 19/16 and vice Verse
+
+when you apply Euclids equations to the fractions that give Yiu ( 2,4,1,2) and (1,1,4,3 )
+
+when mapped to the GP you get 
+
+UURO and THRUTH 
+
+which sounds like "YOUR TRUTH " phonetically without the Y 
+Image
+Zaveon Carlio
+OP
+ — 12/2/26, 4:23 AM
+if I find anything else , I'll update this forum .
+Zaveon Carlio
+OP
+ — 12/10/26, 10:42 AM
+--------UPDATE ALERT----
+Zaveon Carlio
+OP
+ — 12/10/26, 10:53 AM
+so as we know the left side of the tree gives us the fraction 14/31 based of the spiral path of RLRRRRLR 
+
+The middle part of the tree which is the dots gives us in binary 22/31 
+
+ and the right side gives us RLRRRRLR 
+which is 29/16
+
+
+now with these 3 fractions we turn them into 8 bit binary sequence and extract the decimals 
+
+ Each 8-letter L/R path is an 8-bit binary string (L = 0, R = 1) 
+
+LLRRRRLR 14/31
+ (00111101 )= 61 in decimal 
+
+LRRLLRRR 22/31 (01100111) = 103
+
+
+RLRRRRLL (10111100 = 188, or inverted 01000011 = 67 ( because the right side is the exact mirror of the left side I inverted this binary to give us out 3rd prime number ..
+
+
+if we map these primes to the gematria primus runes 
+
+61-B
+103-Y
+67-E 
+
+I find it very ironic how this sections is very close to the end of the book with the word "BYE" appearing within the artwork itself aswell as all 3 prime being "SUPER PRIMES"
+
+also when applying the Euclid equation to the spirals and applying them to the brocot trees  as mentioned above at the beginning we get   1,1,4,3
+2,4,1,2  UURO THRUTH ( The missing Y finally appears ) 
+if I find any more details I'll update this section
+Zaveon Carlio
+OP
+ — Yesterday at 1:56 PM
+-------UPDATE-------
+
+
+I have a feeling that this could be a clue leading us to the magic square 
+Image
+CicadaBot
+APP
+ — Yesterday at 1:56 PM
+Green Tea collected by @Zaveon Carlio
+Zaveon Carlio
+OP
+ — Yesterday at 1:57 PM
+I have a theory that if I can figure out what this magic square could be used for , I could apply it to page 40 
+Zaveon Carlio
+OP
+ — Yesterday at 2:15 PM
+312 in the magic square 
+
+if we apply this to the calkin tree we get 10/33 fraction
+
+what if 312 being 10/33 is another clue seeing that the magic square total is 3301 
+Zaveon Carlio
+OP
+ — Yesterday at 2:28 PM
+also it's the only word with that GP sum that appears  in the magic square 
+in stern brocot tree it's 13/30.
+I'll update this forum if I find any more information
+Zaveon Carlio
+OP
+ — Yesterday at 2:53 PM
+-------UPDATE -------
+
+when applying these magical numbers to the Trees there are only 4 numbers that produces 5  primes from its fractions
+
+both trees 
+204 = 24/17 (2417)
+204=12/29(1229)
+
+312= 10/33(1033)
+
+934= 75/29 (7529)
+
+1071 = 50/11(5011)
+
+the one that's is most obvious is 1033 
+
+but when looking at 7529 
+
+• Its totient (7528) mod 29 is 17, which is B.
+• The number itself mod 29 is 18, which is E.
+• Its position, 954, mod 29 is 26, which is Y
+
+
+these are the exact 3 letters we got from the beginning by finding the fractions within the spiral arts and converting them to decimal to give is 61 -103-67 (BYE) or (BEY) 
+----OFF TOPIC----
+
+
+I decided to search for the meaning of "BEY" out of curiosity.
+NB!!!!!! this is a small rabbit hole for fun
+Image
+Image
+Zaveon Carlio
+OP
+ — Yesterday at 3:00 PM
+look at the dots above his head aswell as the spirals on his gown , looks similar to the spirals on the tree aswell for page 3 when they conjoined together 
+I'll leave a small link  describing him 
+
+
+https://en.wikipedia.org/wiki/Bey
+Bey
+Bey, also spelled as Baig, Bayg, Beigh, Beig, Bek, Baeg, Begh, Beg, or Beğ, is a Turkic title for a chieftain, and a royal, aristocratic title traditionally applied to people with special lineages to the leaders or rulers of variously sized areas in the numerous Turkic kingdoms, emirates, sultanates and empires in Central Asia, South Asia, Sout...
+Bey
+Zaveon Carlio
+OP
+ — Yesterday at 3:12 PM
+Anyways if I find any more information regarding the magic square I will update this forum
+Zaveon Carlio
+OP
+ — Yesterday at 3:33 PM
+all the numbers that produces prime fractions when run through both trees . 
+Image
+Zaveon Carlio
+OP
+ — Yesterday at 3:44 PM
+the horizontal bars all sum to 2209 (a perfect Prime square )
+Image
+Zaveon Carlio
+OP
+ — Yesterday at 3:51 PM
+while the verticle including (809) is 3301
+playing around with the image
+Image
+looks like the number 3 mirror (33)
+bosinnchik — Yesterday at 8:55 PM
+Hey/ First of all, huge respect for the deep dive into number theory - connecting Stern-Brocot and Calkin-Wilf trees to the page 40 artwork is a really creative angle, and it’s cool to see how the binary paths line up with the magic square numbers (like 312 mapping to 10/33).
+Since you asked for feedback to help speed up the process, I double-checked some of the math steps along the way and noticed a few small slips (looks like the AI helper mixed up a couple of numbers) that might be throwing you off track:
+Euclid’s steps for 22/31 and 19/16: In your earlier post, the division shown for 22/31 actually used 14 instead of 22 (31 ÷ 14), which gave [0; 2, 4, 1, 2]. For 22/31, the actual continued fraction is [0; 1, 2, 2, 4]. Similarly, the quotients (1, 1, 4, 3) come from 29/16, not 19/16 (which gives [1; 5, 3]).
+Super-primes check: For 61, 103, and 67 - 67 is indeed a super-prime (the 19th prime), while 61 (18th) and 103 (27th) have composite indices, so they aren't technically super-primes.
+Rule consistency: Inverting the bits on RLRRRRLL to turn 188 into 67, or mixing different properties of 7529 (totient, value, and prime index) to get B-E-Y, introduces extra degrees of freedom. With enough transformations, it's easy to unintentionally force patterns like 3301 or BYE out of almost any dataset (classic apophenia trap that we all fall into with Liber Primus).
+
+In Liber Primus, valid keys always produce an immediate statistical jump (Index of Coincidence) when applied to the runes. Before going deeper down the "Bey" rabbit hole, the best next step would be to formalize a strict, objective rule for counting the spirals across all the branch pages (pages 40-53) and test these resulting numbers as shifts/keys directly against the page 40 ciphertext.
+Keep up the curiosity even dead ends help narrow down the search space... 
+Zaveon Carlio
+OP
+ — Yesterday at 9:56 PM
+@bosinnchik Thank you for challenging my perspective , I do have some correction to make above as I have noticed some mistakes you pointed out , at certain points 
+
+the main fractions however are 14/31 (0214)
+
+opposite tree 29/16 (01143)
+
+and middle tree is 22/31 
+
+
+
+I made a mistake with the other fractions and got it mixed up 
+
+upon 188 binary inverted to give us a prime decimal , the reason I did that was because of how the right mirrored the left but I do agree upon the degrees of freedom to produce such results( just realised the mislead , thank you for the correction ) 
+Zaveon Carlio
+OP
+ — Yesterday at 10:00 PM
+I will correct those mistakes above , and build a seperate forum post highlighting Important points that lead me to this theory ,that  that will explain my work more clearly , as I do believe the rotational paths has given us a clue that the magic square could possibly be used for this specific section 
+bosinnchik — Yesterday at 10:12 PM
+Glad it helped, man!! Just a quick heads-up before you put together the forum post. make sure to swap 19/16 for 29/16 in your notes, since 29/16 is the actual fraction that comes out of the tree path (RLRRRRLL in Stern-Brocot / LLRRRRLR in Calkin-Wilf) and gives the (1, 1, 4, 3) quotients.
+Looking forward to seeing the structured post and how the magic square shifts test out against the page 40 runes. Good luck with the hunt brother, hell yeah!
+Zaveon Carlio
+OP
+ — Yesterday at 10:13 PM
+thank you , If you hadn't had pointed that out I would have never have picked it up myself  ! much respect!
+@bosinnchik
+bosinnchik — Yesterday at 10:15 PM
+np brotha

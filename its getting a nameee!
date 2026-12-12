@@ -1,0 +1,177 @@
+Complete summary — Cicada 3301 / Liber Primus Page 0
+We've been investigating Liber Primus 2, page 0, which we've nicknamed Patient Zero. The main goal is to find a cipher or extraction method that reveals the page's message, even if we can only recover broken-English fragments at first.
+
+You want us to work collaboratively: I'll investigate, test theories, compare existing research and try to reconstruct words rather than repeatedly asking you what to test next.
+1. Our main objective
+We're trying to:
+- Find a reproducible cipher or decoding method for Patient Zero.
+- Use information from the internet, solved Liber Primus pages and our research repository.
+- Investigate mathematical patterns, especially prime word sums.
+- Reconstruct the message one rune or word at a time.
+- Preserve partially decoded words, even if the English is broken or incomplete.
+- Keep undecoded runes rather than inventing translations.
+- Distinguish actual findings from guesses, while still exploring unusual possibilities.
+You specifically want to work backwards from partially recovered words where possible: if a rune appears to correspond to a known plaintext letter, we can use that correspondence to investigate neighbouring runes.
+2. Patient Zero — the page we're investigating
+Our working transcription contains:
+- 262 runes
+- 65 word groups
+- 12 visual lines
+The page uses the Gematria Primus rune alphabet.
+
+Its opening groups are:
+ᛋᚻᛖᚩᚷᛗᛡᚠ-ᛋᚣᛖᛝᚳ.
+ᚦᛄᚷᚫ-ᚠᛄᛟ-/
+ᚩᚾᚦ-ᚾᛖᚹᛒᚪᛋᛟᛇᛁᛝᚢ-
+Direct transliteration produces something resembling:
+SHEOGMIAF SYENGC.
+THJGAE FJOE /
+ONTH NEWBASOEOINGU
+This is not plaintext. It's just the rune-to-letter transliteration.
+3. Mathematical theories we've investigated
+Prime word sums have been one of the most interesting recurring leads in your research.
+
+We've explored several related ideas:
+
+Prime word sums
+
+Assigning Gematria Primus numerical values to runes and adding the values within each word.
+
+We previously had a list claiming 20 prime sums, but a later research report used A=1 through Z=26 and found 16. Those are different numerical systems, so the counts cannot be compared directly. The earlier GP calculation still needs a clean independent verification.
+
+Emirps and prime-mirps
+
+An emirp is a prime whose digit reversal is also prime.
+
+We've explored whether reversed prime values, shared middle digits and prime-mirp constructions could reveal something about the page.
+
+Carmichael numbers
+
+We discussed whether composite numbers that behave like primes under Fermat's primality test might have a role in the page's construction.
+
+Digit sums
+
+A reported clue involved a digit sum of 29. We haven't established exactly how that clue connects to Patient Zero.
+
+137 and Fibonacci
+
+We discussed a possible numerical relationship:
+1755 - 1618 = 137
+Other related observations included 3373 and its reversed digits, 3733.
+
+These are interesting numerical coincidences, but no repeatable extraction method has been established.
+
+Stern–Brocot and Calkin–Wilf trees
+
+We explored whether prime sums could be turned into rational numbers and then converted into binary paths or indexing sequences.
+
+So far, these attempts haven't produced readable text.
+4. Other cipher methods we've tried
+We've considered:
+- Atbash and inverted Gematria.
+- Caesar shifts.
+- Vigenère using DIVINITY.
+- Vigenère using FIRFUMFERENFE.
+- Prime-totient sequences.
+- Binary conversion, inversion and reversal.
+- Morse code using rune values, word lengths and spacing.
+- Rune ordering and line structures.
+- Prime indices and modulo-29 extraction.
+The known Liber Primus methods are useful controls, but applying them directly to Patient Zero hasn't produced a reliable translation.
+
+We also investigated whether the visual spacing could encode Morse. Your repository contains a note suggesting that the gaps are mostly regular, with too few unusual gaps to establish a convincing dot-and-dash system.
+5. The Russian-writing theory
+You noticed writing along the side of the page that you believed was Russian.
+
+We discussed three possibilities:
+1. The writing is actual Russian text.
+2. It contains a Russian-language clue or key.
+3. The cipher itself uses Russian letters, phonetics or alphabet ordering.
+These possibilities aren't equivalent. Russian marginal text could be an instruction or hint without the main ciphertext being a Russian cipher.
+
+We hadn't established a confirmed transcription or decoding of that writing.
+6. Visual and structural experiments
+We also investigated whether the runes might encode shapes rather than ordinary text.
+
+One repository note describes plotting grouped rune sequences as connected lines. One result resembled a turtle or animal.
+
+However, shuffled-data controls produced similar visual coincidences. The connected structure was order-dependent, but the animal interpretation wasn't reliable.
+
+The red-dot clusters were considered more likely to be decorative ornaments.
+7. The binary experiments
+We converted a reconstructed/transliterated text into binary, then you asked to invert and flip it.
+
+The transformation used was:
+1. Convert the text into 8-bit ASCII.
+2. Reverse the entire bitstream.
+3. Invert every bit.
+4. Convert the result back into bytes.
+5. Attempt to decode those bytes as text.
+The resulting output wasn't readable ASCII.
+
+We discussed that reversing an entire bitstream is different from reversing the bits inside each byte. Those are separate transformations worth distinguishing.
+8. Our research repository
+We've been using your repository:
+cicada-01-lp2-research on GitHubIt has two important branches:
+Branch	Purpose
+main	Contains the prime-mirp / Carmichael-number discussion
+proflapislazuli-ctrl-patch-1	Contains the larger collection of research files, transcriptions, images and experiments
+The patch branch includes files such as:
+- 0.jpg
+- liber-primus__known-plain-text.txt
+- liber-primus__transcription--master.txt
+- liber-primus__transcription--sentences.txt
+- morse code?
+- byte-strings.txt
+- interesting
+- another one
+- the utuiwerjjrjke
+- vGMK330j.txt
+- hexi's
+- rtfy
+- nbbbbbfgb
+The the utuiwerjjrjke note documents the visual plotting experiment.
+
+Latest repository check: the branch hashes were unchanged from the previous check:
+- Main: 30fe6d89989dc3dfa98393db0ce28b689a8ac441
+- Patch: e4a47c1bd1c19542aa14418358fe464c0dcc398c
+I should continue checking both branches whenever we continue this investigation, as you requested.
+9. The wider Liber Primus research
+We also looked at known solved pages to understand the kinds of techniques Cicada has used.
+
+Some examples:
+Solved section	Known method
+A Warning	Atbash / inverted Gematria
+Welcome / Wisdom	Vigenère with DIVINITY
+A Koan / Instruction	Atbash combined with a Caesar shift
+The I	Vigenère with FIRFUMFERENFE and F-interrupters
+An End	Prime-totient sequence and F-interrupters
+Parable	Plaintext transliteration
+The important distinction is that LP2 pages 0–55 remain unsolved in the research references we've discussed. Page 0 is part of that unsolved section.
+
+These solved pages give us known methods to compare against, but don't prove that Patient Zero uses any of them.
+10. The deep-research attempt
+You explicitly asked me to use all available internet information about page 0 alongside our repository.
+
+A deep-research report was produced. Its conclusions were:
+- It did not recover verified plaintext.
+- It reported 16 prime word sums using A=1–Z=26, with 3 reversible-prime cases.
+- It reported no successful Carmichael-number extraction.
+- It found no convincing output from the 137/Fibonacci experiments.
+- It found no useful plaintext from Stern–Brocot or Calkin–Wilf paths.
+- It found no convincing Morse result.
+- It reported that the known LP1 methods did not decode Patient Zero.
+- It did not establish any confirmed English words.
+One important caveat: the report's calculations and some transliterations still need independent checking. We shouldn't treat every statement in that report as proven simply because it was included in the report.
+Where we currently stand
+Page 0 remains unsolved
+We have a working transcription, a growing collection of numerical observations, a repository of experiments, and several theories worth investigating further.
+
+But we do not yet have a verified cipher, a confirmed plaintext word or a reliable broken-English translation.
+What I think we should focus on next
+1. Prime word sums: Recalculate all 65 groups using the actual Gematria Primus values, then investigate their relationships, reversals, digit sums and prime ranks.
+2. Word-by-word reconstruction: Compare Patient Zero's rune sequences against known solved plaintext and look for reusable rune correspondences.
+3. The Russian marginal writing: Identify and transcribe it accurately before assuming what role it plays.
+4. Combined numerical extraction: Test whether the prime sums, 137 lead and other mathematical observations work together rather than independently.
+5. Broken-English reconstruction: Keep a running record of possible fragments, including incomplete words, without pretending guesses are confirmed.
+The main thing I don't want us to lose: we're not just trying to make the page produce a random English-looking sentence. We're trying to find a method that explains the runes and gives us something we can build on. Even recovering a few reliable letters would be progress.

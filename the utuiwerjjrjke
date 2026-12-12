@@ -1,0 +1,16 @@
+What I did:
+
+Took grouped rune sequences from Liber Primus ciphertext and rendered them as order dependent connected line plots (not scatter plots, the line order follows the sequence order).
+
+In one render (grp_all_d2), there's a connected blob/line structure that looks like it could be a turtle or animal shape.
+
+Separately, I rendered red dot positions as a grid bitmap (checkerboard style). There's a repeating pattern, but it looks more like printer's ornaments/fleurons.
+
+What I checked:
+
+Ran null calibrations with shuffled data. Similar line arrangements CAN produce pareidolia, random squiggles that look like animals.
+The red dot clusters are almost certainly just repeated ornaments, not intentional images. I'm not pushing that one.
+
+Where I'm at:
+
+I'm NOT claiming there's a turtle. The null test shows I could be seeing faces in clouds. But I haven't fully killed it either, because the grp_all_d2 structure is order dependent (shuffling destroys it), which means it's real structure in the data, even if the "turtle" interpretation is pareidolia.
