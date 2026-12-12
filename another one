@@ -1,0 +1,297 @@
+
+CicadaBot
+APP
+ — 17/03/2025 21:18
+61
+It's also prime!
+95111 — 17/03/2025 21:37
+$gp sum folly
+CicadaBot
+APP
+ — 17/03/2025 21:37
+258
+95111 — 17/03/2025 21:37
+$gp sum wisdom
+CicadaBot
+APP
+ — 17/03/2025 21:37
+270
+95111 — 17/03/2025 21:37
+$gp sum folly wisdom
+CicadaBot
+APP
+ — 17/03/2025 21:37
+528
+95111 — 17/03/2025 21:37
+Sorry for the spam, I forgot this is not bot commands...
+⌈℻⌋ ᖰᚙHorseTzuᚙᖳ — 17/03/2025 23:36
+Lmao
+tz18
+OP
+ — 20/03/2025 04:55
+Image
+page 40, another one with no "period"
+CicadaBot
+APP
+ — 20/03/2025 04:55
+Rice collected by @tz18
+tz18
+OP
+ — 20/03/2025 04:55
+I'm gonna go with "But later"
+or "But After"
+lin_sivvi — 20/03/2025 06:42
+“For every” was an interesting crib from someone who suggested that it was the first two words in a quotation.  Because there’s no punctuation after the red text 
+tz18
+OP
+ — 20/03/2025 15:29
+oh yeah that's right
+forgot about that one
+tz18
+OP
+ — 27/03/2025 01:43
+there's no more red text until page 53!
+Image
+5,4,4,11,2,3,2,6,5,5,2,2
+I'm going to say I think the last two words are "to be"
+tz18
+OP
+ — 27/03/2025 01:52
+"Within your self"
+agreatfolly — 27/03/2025 17:16
+This is interesting.
+Circadian (Cro-Magnon) — 28/03/2025 11:15
+i get some of the info in this page, does this solve pages?
+95111 — 28/03/2025 12:03
+Could you elaborate more?
+Dinger [DCPH],  — 28/03/2025 12:06
+Intelligent could fit the 11 rune word as long as it’s a type of cypher that’s hiding doublets 
+Circadian (Cro-Magnon) — 28/03/2025 13:29
+uhh
+Dinger [DCPH],  — 28/03/2025 14:03
+Cribbing is an approach based on guessing the words in the text and then analyzing the patterns between the text in the lp and the guess. It doesn’t solve pages but it could help with determining the type of cipher used
+ [DCPH], 
+Circadian (Cro-Magnon) — 29/03/2025 02:56
+oh finally i understand cribbing, but how about sum?
+tz18
+OP
+ — 31/03/2025 20:02
+page 54: 1,8
+Image
+A noun
+Dinger [DCPH],  — 31/03/2025 20:19
+$gp sum A paradigm 
+CicadaBot
+APP
+ — 31/03/2025 20:20
+553
+Dinger [DCPH],  — 31/03/2025 20:20
+$gp sum a distance
+CicadaBot
+APP
+ — 31/03/2025 20:20
+535
+Dinger [DCPH],  — 31/03/2025 20:30
+$gp sum O pilgrims
+CicadaBot
+APP
+ — 31/03/2025 20:30
+!emirp osla s'tI
+337
+It's also prime!
+ [DCPH], 
+veritas [LOST],  — 31/03/2025 20:42
+That is a VERY good crib
+7he5haman — 31/03/2025 21:18
+Yeah!
+
+Also 337 has come up for me recently
+Lemme check where
+veritas [LOST],  — 31/03/2025 21:52
+It also really puts my mind at ease cause I just hate looking at that page of ciphertext so much for some reason
+tz18
+OP
+ — 31/03/2025 22:02
+$gp sum A direction.
+CicadaBot
+APP
+ — 31/03/2025 22:02
+503
+It's also prime!
+tz18
+OP
+ — 31/03/2025 22:03
+That's what imma go with
+veritas [LOST],  — 31/03/2025 22:04
+$gp sum A TEACHING
+CicadaBot
+APP
+ — 31/03/2025 22:04
+380
+veritas [LOST],  — 31/03/2025 22:04
+$gp sum A FOLLOWER
+CicadaBot
+APP
+ — 31/03/2025 22:04
+356
+veritas [LOST],  — 31/03/2025 22:09
+Any ideas for a crib that could entertain the side art correlation theory?
+lin_sivvi — 31/03/2025 22:31
+A postlude
+For the side art correlation theory: assume that the side art is “dead tree”
+GP(Dead Tree) = 491
+
+Cribs with GP Sum = 491
+
+A particle
+A synthesis
+A severity
+A judiciary
+A nobility
+A selenium
+A humility
+I narrated
+A straggle
+A postlude
+A numeracy
+A mycology
+Th validity
+Th languages
+Th descending
+Th delicacy
+Some other cribs: A glossary
+
+A hexagram
+A wordlist
+
+A farewell
+
+A textdump 
+
+A syllabus
+
+A checksum
+
+A textbase
+
+A keystream
+
+A foreword
+
+A schedule
+
+A sentence
+
+A postface
+
+A direction 
+
+
+Synonyms to a warning
+
+A prophecy
+
+A guidance
+veritas [LOST],  — 31/03/2025 22:36
+Awesome. What program did you use to get the sum-based cribs?
+hcaltrom — 31/03/2025 22:38
+a postlude is interesting
+not sure i looked at that specifically
+7he5haman — 31/03/2025 23:15
+Also strong for sure
+7he5haman — 31/03/2025 23:15
+Nice
+lin_sivvi — 31/03/2025 23:50
+Coded in python. I used mortlach’s n gram list, made some educated guesses on what the side art could be, calculated the gp sum, calculated the gp sum of all of the n grams, then filtered down the n gram lists to those with the same gp sum as the side art. Then manually filtered out bad cribs
+The other cribs I just manually looked through mortlach’s n gram list while I was bored, and jotted down stuff that was interesting
+My favorite cribs are a postlude, a farewell, a glossary, a checksum and a wordlist. Each helps to either address its placement at the end of the lp (iea postlude) or address why there’s no punctuation in the text of the section (ie a checksum)
+tz18
+OP
+ — 06/04/2025 06:57
+Yeah, so that was the last unsolved red text 
+tz18
+OP
+ — 06/04/2025 21:40
+
+GIF
+Dinger [DCPH],  — 07/04/2025 14:24
+Since were finished the red text lets try to crib some other sections
+Quote from pg.40
+Image
+lin_sivvi — 07/04/2025 23:23
+After the quotations, there’s 2 words. The second word could be “said”. Don’t know what the first word could be. It can’t be stuff like “master” or “pilgrim”
+veritas [LOST],  — 07/04/2025 23:31
+What if we get names for the characters…:ohno:
+tz18
+OP
+ — 08/04/2025 01:08
+yes! said cribs should also be doable
+ [LOST], 
+⌈℻⌋ ᖰᚙHorseTzuᚙᖳ — 08/04/2025 01:11
+John and Samuel
+tz18
+OP
+ — 14/10/2026 21:09
+i really like this one tbh
+⌈℻⌋ ᖰᚙHorseTzuᚙᖳ — 15/10/2026 00:50
+$gp sum seek within
+CicadaBot
+APP
+ — 15/10/2026 00:50
+Sum of SEEK WITHIN: 315
+M — 15/10/2026 09:26
+$gp sum THAT IS THE END OF THYME
+CicadaBot
+APP
+ — 15/10/2026 09:26
+It's also prime!
+Sum of THAT IS THE END OF THYME: 757
+M — 15/10/2026 09:26
+$gp sum HIDE THIS AT HARG
+CicadaBot
+APP
+ — 15/10/2026 09:26
+Sum of HIDE THIS AT HARG: 603
+DorkyHead101 — 16/10/2026 04:51
+$gp sum A BEGINNING
+CicadaBot
+APP
+ — 16/10/2026 04:51
+Sum of A BEGINNING: 410
+DorkyHead101 — 16/10/2026 04:52
+$gp sum A REFERENCE
+CicadaBot
+APP
+ — 16/10/2026 04:52
+Sum of A REFERENCE: 431
+It's also prime!
+DorkyHead101 — 16/10/2026 04:54
+$gp sum A REFLECTION
+CicadaBot
+APP
+ — 16/10/2026 04:54
+Sum of A REFLECTION: 525
+DorkyHead101 — 16/10/2026 04:55
+$gp sum A DIRECTORY
+CicadaBot
+APP
+ — 16/10/2026 04:55
+Sum of A DIRECTORY: 488
+DorkyHead101 — 16/10/2026 04:55
+$gp sum A REVELATION
+CicadaBot
+APP
+ — 16/10/2026 04:55
+Sum of A REVELATION: 610
+Zaveon Carlio — 18/10/2026 03:50
+How about "LOUD RUGAE"
+C — 31/10/2026 08:52
+The fibonacci sequence is featured in GEB under "The Location of Meaning", so this may be "F I N D•M EA N I NG"
+heck — 31/10/2026 09:53
+I like that M EA N ING is only 4 runes.
+C — 31/10/2026 10:06
+So it could be the first word too
+Scott — 05/11/2026 16:52
+M EA N ING - F O U N D
+7he5haman — 05/11/2026 17:38
+Nice, also, hello!
