@@ -1,0 +1,357 @@
+CICADA 3301 — Liber Primus Investigation Recap
+Still unsolved
+Calculations preserved
+Our investigation has focused on Liber Primus Book 2 (LP2), Pages 0–2, trying to uncover the encryption method rather than simply guessing what the runes say.
+
+The goal is to find a reproducible decryption that produces meaningful plaintext, explains the page structure, and survives testing against multiple pages.
+
+Our designated starting point is:
+PATIENT ZERO
+scienceblogs.de
+LP2 — Page 0
+- 262 runes
+- 65 recorded groups in our earlier transcription analysis
+- All 29 Gematria Primus symbols represented
+- 13 red opening runes
+- Inverted crosses appearing in the page's visual structure
+Our standing rule: Every new cipher, numerical sequence, rune-value system, or calculation must be tested against Patient Zero. A method that produces an interesting result on another page must also be tested against Page 0.
+1. The pages we're investigating
+Our current scope:
+Page	Rune count	Notes
+LP2 Page 0	262	Patient Zero
+LP2 Page 1	266	Second page
+LP2 Page 2	201	Third page
+Total	729	27 × 27
+Verified arithmetic
+The combined rune count is exactly:
+\[
+262+266+201=729=27^2
+\]
+This is one of our most interesting structural observations.
+
+For comparison, we also examined five solved LP1 Cicada pages:
+- LP1 Page 01
+- LP1 Page 09
+- LP1 Page 13
+- LP1 Page 15
+- LP1 Page 16
+Together, these contain:
+\[
+676=26^2
+\]
+This gives us an intriguing comparison:
+Collection	Runes	Square
+Selected LP1 pages	676	26 × 26
+LP2 Pages 0–2	729	27 × 27
+Hypothesis: The square numbers may indicate an intentional structural relationship.
+
+However, we have not demonstrated that either collection was intended to be arranged as a square grid.
+2. Gematria Primus analysis
+We have been working with the 29-rune Gematria Primus alphabet.
+
+Each rune has:
+- A numerical index.
+- An associated prime number.
+- A position in the alphabet.
+We have explored both numerical systems rather than assuming one is the correct encryption layer.
+
+The important distinction:
+- Gematria indices provide a 0–28 alphabet.
+- Prime values provide a second numerical representation.
+This means the same ciphertext can be analysed through two different mathematical systems.
+Patient Zero numerical results
+Our earlier calculations produced:
+Measurement	Result
+Total index sum	3,658
+Total prime sum	13,356
+Average index	13.96
+Average prime	50.98
+Index sum mod 29	4
+Prime sum mod 29	16
+Index sum mod 256	74
+Prime sum mod 256	44
+These are recorded calculation results, not decrypted plaintext.
+Index of Coincidence
+We also calculated the Index of Coincidence.
+\[
+IC\approx0.0343
+\]
+For uniformly distributed symbols across 29 possible runes:
+\[
+\frac{1}{29}\approx0.03448
+\]
+These values are extremely close.
+
+What this suggests: Patient Zero has a distribution consistent with highly uniform or random-looking ciphertext.
+
+It does not prove the encryption is random. It does make straightforward substitution less promising.
+3. The red opening
+One of our earliest observations was the red text at the beginning of Patient Zero.
+
+It contains 13 runes.
+
+We calculated its Gematria index sum:
+\[
+S=662
+\]
+Then:
+\[
+662\bmod29=24
+\]
+That corresponds to the rune ᚪ under our established indexing.
+
+This led us to consider whether the red opening functions as:
+- A key.
+- An instruction.
+- A separate encryption layer.
+- A numerical offset.
+- A title or heading.
+We also proposed the working title:
+
+THE INVERTED PATH
+
+This came from the visual presence of inverted crosses and the unusual structure of the opening.
+
+Important: This is our interpretation, not recovered plaintext.
+4. Prime subtraction experiments
+This is where we started getting some interesting results.
+
+We experimented with subtracting prime values from rune values, including using the previous rune as the subtraction source.
+
+One of the experimental approaches was:
+\[
+D_i=(V_i-P_{i-1})\bmod29
+\]
+Where:
+- \(V_i\) is the current rune's numerical value.
+- \(P_{i-1}\) is the previous rune's prime value.
+- 29 keeps the result inside the Gematria alphabet.
+The interesting output
+We obtained fragments resembling:
+SPADEATHX
+Another recorded output variant began:
+AEPADEATHXNPTHTHEOPEGIAHSNXW...
+The word DEATH caught our attention.
+
+However, there are important problems:
+- The surrounding output is not readable English.
+- We have not established a consistent key or starting position.
+- The output varies between experimental versions.
+- We haven't demonstrated that the result works across all three pages.
+Interesting, but unverified
+We must not treat DEATH as a confirmed discovery. It could be coincidence.
+Other prime experiments
+We also examined:
+- Direct prime substitution.
+- Reversed prime sequences.
+- Prime sequences XORed with FF.
+- Cumulative prime sums.
+- Consecutive differences.
+- Prime subtraction at different offsets.
+One earlier byte-comparison experiment against the word folly found no direct, reversed, or XOR-FF prime-sequence match longer than two bytes.
+
+This was not evidence of a successful decryption.
+5. Word-based numerical analysis
+We also started examining individual word groups rather than processing every rune as one continuous sequence.
+
+For Patient Zero, the recorded results were:
+Measurement	Result
+Recorded groups	63
+Prime-sum groups	21
+Carmichael-sum groups	0
+There is a transcription/counting discrepancy between this 63-group calculation and an earlier 65-group record. We need to reconcile the exact segmentation before relying on word-level statistics.
+Why this matters
+If the encryption operates on complete words rather than individual runes, a character-by-character cipher might never produce readable output.
+
+We need to test:
+- Sum of each word's rune indices.
+- Sum of each word's prime values.
+- Differences between consecutive word sums.
+- Modular reductions.
+- Word lengths against numerical results.
+We have not established a successful word-level decryption.
+6. The Page 55 investigation
+We also explored LP2 Page 55 as a comparison target.
+
+This page has a recorded transcription of:
+- 76 runes.
+- 16 groups.
+We tested a word-based prime subtraction method:
+\[
+D_i=(S_i-(p_i-1))\bmod29
+\]
+We examined offsets:
+- 0
+- 53
+- 54
+- 55
+We also tested individual-rune subtraction.
+Brute-force results
+We tested 10,000 offsets.
+
+Some resulting fragments included:
+Offset	Output fragment
+7	OIROECIAGTPEATHEOIOJ
+14	RNOTHBRYOSEOINGYNCTHI
+53	OHTHYTUINGTHHYIBIAPGH
+203	LINGOTHMRYOSTFYNOYO
+None produced convincing English.
+
+There was also a broader run across 55 unsolved pages, covering book pages 0–49 and 51–55.
+
+No coherent English plaintext emerged from the tested approaches.
+
+Important indexing issue: The canonical Page 55 transcription was identified as page_index 54, with 232 runes and 50 words. This differs from the separate 76-rune/16-group test, so those appear to be different datasets or extraction conventions. We should not combine their results without resolving that discrepancy.
+7. LP1 alignment discovery
+This is arguably one of our most interesting structural leads.
+
+We compared numerical positions in selected solved LP1 pages against LP2.
+
+We found the following alignment:
+LP1 positions	Associated plaintext	Index sums
+467–481	PROGRAM YOUR MIND	105 | 105
+482–494	PROGRAM REALITY	96 | 96
+The interesting part is that the two halves of each phrase have matching index sums.
+
+We also recorded prime-sum relationships:
+Prime sum	Associated phrase
+757	BELIEVE NOTHING FROM THIS BOOK
+716	PROGRAM REALITY
+1009	EXCEPT WHAT YOU KNOW TO BE TRUE
+Another observation:
+\[
+729-13=716
+\]
+The 13 here corresponds to the recorded black-rune count in the relevant comparison.
+
+This is particularly interesting because 716 also appears as the prime sum associated with PROGRAM REALITY.
+Numerical relationships recorded
+However, we have not proven that these relationships encode a message.
+The unresolved alignment
+Our investigation raised several questions:
+1. Are LP1 and LP2 intended to share a numerical arrangement?
+2. Are the matching sums deliberate?
+3. Is there a linear rather than square-grid relationship?
+4. What happens to the remaining 53 cells?
+5. Does the cicada line-selection rule determine which values should be included?
+We have not solved these questions.
+8. Other cipher approaches considered
+We have also discussed building a small experimental decryption engine called CICADA_ENGINE.py.
+
+Its proposed capabilities include:
+Method	Purpose
+Direct Gematria	Convert runes to indices
+Prime mapping	Convert runes to prime values
+Atbash	Reverse alphabet mapping
+Caesar shifts	Test all 29 shifts
+Vigenère	Test candidate keys
+F-rune handling	Retain or remove interruption symbols
+Frequency analysis	Compare distributions
+English scoring	Identify possible plaintext
+JSON output	Preserve experimental results
+Proposed Vigenère keys included:
+- DIVINITY
+- FIRFUMFERENFE
+These were test candidates, not confirmed keys.
+
+We also considered:
+- Reversing the alphabet.
+- Consecutive differences modulo 29.
+- Repeated sequence detection.
+- Numerical keystreams.
+- Periodicity analysis.
+- Cumulative sums.
+- Positive controls using already-solved LP1 text.
+A previous broader analysis of the unsolved corpus reported approximately 12,956 runes and 86 adjacent identical pairs, compared with approximately 447 expected under its uniform-random comparison model.
+
+That result suggested unusual suppression of adjacent repeats, but it was a separate corpus-level analysis, not a direct measurement of Patient Zero alone.
+9. The F-rune and interruption theory
+We have also considered whether the rune ᚠ has a special cryptographic function.
+
+Rather than being ordinary plaintext or ciphertext, it might:
+- Interrupt a numerical sequence.
+- Skip a keystream position.
+- Reset a counter.
+- Separate encryption blocks.
+- Mark a boundary between different operations.
+We proposed testing both versions:
+1. Keep ᚠ as an ordinary symbol.
+2. Remove ᚠ while preserving or skipping the associated keystream position.
+Neither approach has produced a verified solution for Patient Zero.
+
+We also discussed totient-derived prime sequences as another possible numerical keystream, inspired by methods associated with other Liber Primus analyses. This remains a candidate, not a demonstrated LP2 solution.
+10. What we actually know
+Here is the evidence ledger.
+Discovery or experiment	Status
+29-rune Gematria alphabet	Established
+Patient Zero has 262 runes	Recorded
+Pages 0–2 total 729 runes	Verified arithmetic
+729 = 27²	Verified
+Selected LP1 pages total 676 runes	Recorded
+676 = 26²	Verified
+Patient Zero IC ≈ 0.0343	Calculated
+Red opening sum = 662	Calculated
+662 mod 29 = 24	Calculated
+Prime subtraction produces DEATH	Speculative
+LP1/LP2 numerical alignment	Interesting lead
+Inverted Path interpretation	Hypothesis
+F-rune interrupts keystream	Untested
+Totient-based LP2 decryption	Untested
+Complete plaintext for Pages 0–2	Not recovered
+11. What I think we should investigate next
+I would prioritise the following work.
+Investigation roadmap
+1. Reconstruct the exact source data
+   
+   Verify all 729 runes, page boundaries, word groups, colours and special symbols. Resolve the 63/65-group discrepancy.
+2. Test the 27 × 27 theory
+   
+   Arrange Pages 0–2 into a 27 × 27 structure. Test row-wise, column-wise, diagonal and spiral readings without assuming any one arrangement is correct.
+3. Continue prime-based decryption
+   
+   Test previous-rune subtraction, cumulative prime values, differences and alternative starting offsets.
+4. Investigate the F-rune
+   
+   Compare ordinary processing, removal, skipped positions and sequence resets.
+5. Cross-reference LP1
+   
+   Reproduce the 26 × 26 and numerical alignment findings using exact source transcriptions.
+6. Test all three pages
+   
+   Any promising result must work consistently across Pages 0, 1 and 2.
+12. My current leading hypotheses
+These are ranked by how worthwhile they are to investigate, not by proven probability.
+Priority	Hypothesis	Reason
+1	27 × 27 structural arrangement	Exact square total
+2	Prime-derived keystream	Existing numerical experimentation
+3	Cross-page encryption	Pages may share one continuous process
+4	LP1 numerical relationship	Interesting 26²/27² comparison
+5	F-rune interruption	Could explain unusual sequence behaviour
+6	Red opening as a separate key	Distinct visual treatment
+13. Our investigation rules going forward
+I want to preserve these so we don't lose track of what we've already established.
+1. Patient Zero is always LP2 Page 0.
+2. Every new hypothesis gets tested against Patient Zero.
+3. Never call something decrypted because it contains a recognisable English word.
+4. Preserve the exact mathematical operation, including starting offsets and indexing.
+5. Keep failed experiments. They help eliminate possibilities.
+6. Compare results against Pages 1 and 2.
+7. Distinguish verified calculations from interpretations.
+8. Never silently change the rune transcription or numbering system.
+Final assessment
+I don't think we've cracked Liber Primus yet.
+
+But we have several worthwhile leads:
+- The 729-rune square relationship.
+- The 676-rune LP1 comparison.
+- The red opening's numerical value.
+- Prime-based transformations.
+- The potential LP1/LP2 numerical alignment.
+- The possibility of F-rune-controlled keystreams.
+The most important thing is that we stop treating this as a collection of random cipher guesses.
+
+We need one consistent mathematical model that explains all three pages.
+
+Our next major objective should be reconstructing the complete 27 × 27 dataset and testing it systematically.
+
+INVESTIGATION STATUS: ACTIVE — PATIENT ZERO REMAINS UNSOLVED.
