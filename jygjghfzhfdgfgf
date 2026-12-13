@@ -1,0 +1,119 @@
+Cicada 3301 / Liber Primus investigation recap
+Here's where we've got to so far, including what we've tested, what produced results, and what remains unverified.
+1. Patient Zero
+We've designated LP2 Page 0 as Patient Zero — our reference page for testing new theories.
+
+The rule we've established is: whenever we propose a new rune-value system, cipher, calculation, or hypothesis, we should test it against Patient Zero and compare the results with other pages where relevant.
+2. Rune values and Gematria Primus
+We retrieved the Liber Primus page data from the Dukotah/cicada3301 GitHub corpus.
+
+We've been using the Gematria Primus rune mapping, with rune indices from 0–28 and their corresponding prime values:
+- Rune indices: 0–28
+- Prime values: 2–109
+- Multi-character runes such as TH, EO, ING, and AE each count as one rune, not multiple letters.
+This distinction matters when calculating sums, converting to binary, or counting runes.
+3. Hexadecimal conversion
+We explored the decimal-to-hexadecimal approach after you shared the RapidTables converter.
+
+We tested:
+- Individual rune indices converted to hexadecimal.
+- Per-word rune-index sums converted to hexadecimal.
+- Gematria Primus prime sums converted to hexadecimal.
+- Big-endian and little-endian byte interpretations.
+Result: None produced readable plaintext.
+
+Our conclusion was that hexadecimal is a representation of a number, not a decryption method by itself. We still haven't established whether hex should be applied before or after another transformation.
+4. Prime subtraction
+We investigated the formula:
+\[
+x_i' = (x_i - (p_i - 1)) \bmod 29
+\]
+
+We tested variations using:
+- Individual rune values.
+- Per-word rune-index sums.
+- Different starting positions in the prime sequence.
+- Continuous offsets across preceding pages.
+We also tested 10,000 consecutive prime-sequence starting offsets on Page 55.
+
+Result: No convincing plaintext. Some short accidental-looking fragments appeared, but nothing coherent enough to support the method.
+5. Binary conversion across LP2
+This was our most recent major test.
+
+You suggested converting the runes into binary, then regrouping the bits into text.
+
+We tested this across 55 non-empty unsolved pages, covering LP2 Pages 0–55 except Page 50, which contains no runes.
+
+Two encoding methods were tested:
+1. Rune indices represented as 5-bit binary.
+2. Gematria Primus prime values represented as 7-bit binary.
+For both methods, we tested:
+- All eight possible byte-alignment offsets.
+- Normal bit order.
+- Reversed bit order.
+- ASCII byte interpretation.
+No confirmed plaintext
+The highest results from our small English-word test were:
+Page	Method	Words detected
+Page 12	GP prime values, 7-bit, reversed, offset 7	TO AS OR
+Page 18	GP prime values, 7-bit, normal, offset 2	AS IT WE
+
+These pages tied with three detected words each. Patient Zero produced only two hits under one configuration.
+
+Important: These were isolated common words from a small word list, not coherent sentences. Neither Page 12 nor Page 18 is currently a strong candidate.
+6. The LP1 cicada / 26×26 matrix theory
+You shared a discussion from your Discord about combining five LP1 pages containing cicadas:
+- LP1 Pages 01, 09, 13, 15 and 16.
+- Their combined rune count was claimed to be 676, which is \(26 \times 26\).
+- The theory proposes overlaying those runes onto a 27×27 matrix.
+The discussion also included several proposed numerical connections:
+Claim	Proposed connection
+467–481	Equal index sums of 105 and 105
+482–494	Equal index sums of 96 and 96
+105 + 96	201, the claimed rune count of LP2 Page 2
+PROGRAM REALITY	Gematria Primus value 716
+PROGRAM YOUR MIND	Gematria Primus value 757
+Printed line on LP1 Page 13	Gematria Primus value 1009
+
+These are community-proposed observations, not independently verified results in our investigation yet.
+
+The suggested connection between the paired cicadas and instructions for reading LP2 is worth keeping on the board.
+7. "Program your mind" and numerical conversions
+We also examined the suggestion that "PROGRAM YOUR MIND" might refer to programming languages or different numerical bases.
+
+The supplied calculations were:
+Representation	Sum	Result
+ASCII decimal	631	Prime
+Octal digit values	941	Prime
+Hexadecimal numeric components	271	Prime
+Combined sum	1843	Prime
+
+We corrected one conversion error:
+- 1843 decimal is 3463 in octal.
+- 733 decimal is prime.
+- 733 octal equals 475 decimal, which is composite.
+The fact that several sums are prime is interesting, but it isn't sufficient evidence of an intentional encoding.
+
+Current investigation status
+What we have established
+Hexadecimal conversions
+No plaintext
+
+Prime subtraction
+No plaintext
+
+Binary-to-ASCII
+Weak matches only
+
+LP1 cicada matrix
+Unverified theory
+
+Programming / number bases
+Interesting arithmetic
+
+
+Our strongest reference: Patient Zero (LP2 Page 0).
+
+Our best next step: Improve the binary test with a much larger English dictionary and n-gram scoring, then compare the strongest results against Patient Zero. That will help us avoid chasing accidental words.
+
+One important distinction: We have tested particular interpretations of these ideas, not disproved the ideas themselves. For example, our binary test only checked fixed-width rune encodings regrouped into ASCII bytes. Other binary interpretations remain open.
