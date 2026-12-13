@@ -1,0 +1,90 @@
+Cicada 3301 — Cryptanalysis Recap
+Here's a recap of the methods we've tried in this investigation, focusing on Patient Zero (LP2 Page 0) and the decimal-to-hexadecimal-to-binary experiment.
+1. Decimal → hexadecimal → binary
+This was our most recent experiment.
+
+We started with the Gematria Primus prime values for the opening runes:
+Rune	Gematria Primus value	Hexadecimal	Binary
+ᛋ	53	35	00110101
+ᚻ	23	17	00010111
+ᛖ	67	43	01000011
+ᚩ	7	07	00000111
+ᚷ	17	11	00010001
+ᛗ	71	47	01000111
+ᛡ	107	6B	01101011
+ᚠ	2	02	00000010
+The combined binary sequence was:
+0011010100010111010000110000011100010001010001110110101100000010
+Important finding: converting those hexadecimal values to binary simply restores the original decimal values. It hasn't introduced a new transformation yet.
+2. Binary → 5-bit groups → Gematria Primus runes
+We tried grouping the 64-bit sequence into groups of five bits, then treating each group as a Gematria Primus rune index.
+
+Using 1-based indexing, the result was:
+6, 20, 11, 20, 6, 1, 24, 17, 8, 29, 21, 16
+Which maps to:
+C M I M C F D T W EA L S
+Corrected rune transliteration:
+CMIMCFDTWEALS
+This did not produce readable English.
+
+We also tested the other four possible starting offsets for the 5-bit groups. None produced convincing English.
+3. 6-bit grouping
+We also tried dividing the binary sequence into groups of six bits.
+
+The problem was that many resulting numbers exceeded the available 29 Gematria Primus rune positions.
+
+No convincing plaintext emerged.
+4. Other methods previously investigated
+These experiments were recorded in our earlier cryptanalysis notes.
+Method	What we tested	Result
+Prime values	Gematria Primus rune values	No confirmed plaintext
+Prime word sums	Adding values within word groups	Inconsistent results between notes
+Emirp values	Reversing prime numbers	No confirmed plaintext
+7-bit binary	Converting prime values into 7-bit binary	No readable plaintext
+Bit reversal	Reversing each 7-bit group	Garbled output
+Bit inversion	Inverting binary bits	No readable plaintext
+Reverse ordering	Reversing the rune/value sequence	No readable plaintext
+Fibonacci	Fibonacci-related transformations	No confirmed plaintext
+137	Testing relationships involving 137	No confirmed plaintext
+Stern-Brocot	Stern-Brocot/Calkin-Wilf number relationships	No confirmed plaintext
+Morse	Testing rune groupings and spacing	No confirmed plaintext
+Atbash	Alphabet reversal	No confirmed plaintext
+Caesar	Alphabet shifts	No confirmed plaintext
+Vigenère	Keys DIVINITY and FIRFUMFERENFE	No confirmed plaintext
+Totient	Euler's totient function	No confirmed plaintext
+The 7-bit reversal experiment produced the opening output:
+VtapDqk 
+It also failed when checked against known solved Liber Primus pages, meaning we have no reason to treat it as a general Liber Primus decoding method.
+5. Patient Zero: our reference page
+We established Patient Zero as our name for the first unsolved Liber Primus page, LP2 Page 0.
+
+Our notes contain:
+- 262 runes.
+- 65 word groups.
+- A transliteration of the page.
+- Several recorded numerical experiments.
+There is one discrepancy we still need to resolve: two earlier notes report different counts of prime-valued word sums — 16 versus 18. We should verify the rune transcription and calculation method before relying on either number.
+6. What we have actually established
+Verified observations
+- The opening eight rune values convert correctly into the hexadecimal and binary values shown above.
+- Converting those binary values back to decimal returns the original Gematria Primus values.
+- The tested 5-bit groupings do not produce convincing English.
+- The tested 6-bit groupings do not produce convincing English.
+- The 7-bit reversal approach did not pass our known-solved-page control test.
+Still speculative
+- Whether the binary sequence needs to be reversed or rearranged before grouping.
+- Whether the rune indices should be zero-based or one-based.
+- Whether the prime values are inputs to a second mathematical transformation.
+- Whether word boundaries, rather than individual rune boundaries, determine the encoding.
+7. Where we should continue
+I would not discard the binary experiment yet. We've only tested a limited set of interpretations.
+
+The next useful tests are:
+1. Reverse the entire binary sequence before grouping.
+2. Reverse the bit order inside each byte.
+3. Group from the opposite end of the binary sequence.
+4. Test zero-based versus one-based rune indexing.
+5. Test the same methods against Patient Zero's complete 262-rune transcription.
+Our current conclusion: We have not decrypted Patient Zero. We have eliminated several straightforward interpretations, but we haven't established that the prime values are the correct input to the cipher in the first place.
+
+The important thing is to keep every tested method and its exact output recorded, so we don't accidentally repeat failed experiments or mistake an interesting coincidence for a solution.
