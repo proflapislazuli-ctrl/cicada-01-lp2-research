@@ -1,0 +1,64 @@
+ThirLateralEye — 11/16/26, 10:03 PM
+I am not saying that this must be it, to be clear, but that's an example of how we could aim our investigations on LP1
+CicadasKoan(not a nihilist) — 11/16/26, 10:04 PM
+but what other base besides 29 was needed to solve lp1?
+ThirLateralEye — 11/16/26, 10:04 PM
+well, we used modulo29 to be more precise, not the base representation of a number - which is what they do with cuneiform, representing a number in a base 
+same realm, different application
+CicadasKoan(not a nihilist) — 11/16/26, 10:06 PM
+i'm not sure if the radix can fit
+i did fail math so..theres that.
+ThirLateralEye — 11/16/26, 10:07 PM
+don't tell me... XD
+I was among the last people in my class at math
+CicadasKoan(not a nihilist) — 11/16/26, 10:07 PM
+i was less than that, i just quit school
+ThirLateralEye — 11/16/26, 10:07 PM
+barely passed each year, and not passing physics and latin each year XD 
+CicadasKoan(not a nihilist) — 11/16/26, 10:08 PM
+i'm actually looking forward to doing a physics class in college
+ThirLateralEye — 11/16/26, 10:08 PM
+and yeah, don't ask me why latin was among the subject of a scientific high school learning path XD
+CicadasKoan(not a nihilist) — 11/16/26, 10:08 PM
+17 year old me was an idiot
+ThirLateralEye — 11/16/26, 10:08 PM
+it's fine, it's fine
+don't be too hard on yourself :joy:
+CicadasKoan(not a nihilist) — 11/16/26, 10:09 PM
+meh, its a lot of wasted time having fun
+ThirLateralEye — 11/16/26, 10:10 PM
+but now I am proud that If I was gonna show my math teacher all the LP stuff I am doing she maybe would be hardly following me
+that's a win
+hahaahhahahahahaahhaahahhahahahahahaah
+CicadasKoan(not a nihilist) — 11/16/26, 10:10 PM
+or lock you up if you want to add more bases to an already difficult puzzle
+ThirLateralEye — 11/16/26, 10:10 PM
+ahhahahahahahahahahahahahahaahha
+yeah maybe XD
+CicadasKoan(not a nihilist) — 11/16/26, 10:11 PM
+i was able to snag a few more books that came in for when i go dark
+Image
+ThirLateralEye — 11/16/26, 10:11 PM
+don't worry though, I am locking myself up already for some assumptions
+oh combinatorial algorithms will surely have that chess problem that I am exploring:)
+and its variations
+CicadasKoan(not a nihilist) — 11/16/26, 10:12 PM
+vol 2 has primality
+ThirLateralEye — 11/16/26, 10:12 PM
+I think it's a good lead, it led me to the atbash configuration, and atbash +3 as a consequence, and a possible future approach for 0-2 jpg 
+but I think I cna't use it as is yet because I miss the big picture
+ThirLateralEye — 11/16/26, 10:13 PM
+the first part meaning we could use it as is to solve 2 pages of LP1
+without even checking the runes and the text
+CicadasKoan(not a nihilist) — 11/16/26, 10:13 PM
+my worst fear, is that we have to construct an addendum to GP similar to the very first puzzle in 2012. we didn't have to make it but instead of using a-z they used the ascii for shifts. could you image a malformed GP that includes way more than 29 runes
+ThirLateralEye — 11/16/26, 10:14 PM
+oh that would be a nightmare for sure
+I was also thinking about something similar after rechecking the MIDI puzzle
+and how they used the mod26 to recall the english alphabet
+CicadasKoan(not a nihilist) — 11/16/26, 10:14 PM
+thats why i was pushing back on using prime index of the primes lol adding more to GP will be hellish
+ThirLateralEye — 11/16/26, 10:14 PM
+at the same time they were already hinting to GP
+ThirLateralEye — 11/16/26, 10:14 PM
+no no I get you, don't worry
