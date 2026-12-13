@@ -1,0 +1,752 @@
+Okay, this gives us a much better lead. I think we should take the two phrases seriously as possible plaintext fragments, while keeping them labelled as unverified.
+1. The two phrase candidates fit page 55
+I corrected the word segmentation using the canonical transcription. A hyphen marks a word boundary; a slash marks a line break, and words can continue across lines.
+
+Printed page 55 has 76 runes and 17 word groups, not 19.
+Candidate A — TO BE HEROES
+2
+ᛋᛒ
+Word 3
+2
+ᛉᛗ
+Word 4
+6
+ᛋᛇᚷᛞᚦᚫ
+Word 5
+TO · BE · HEROES
+Candidate B — KEEP IT
+4
+ᛒᚻᛇᚳ
+Word 10
+2
+ᛇᛖ
+Word 11
+KEEP · IT
+The important detail is that these phrases do not overlap. TO BE HEROES occupies words 3–5, while KEEP IT can occupy words 10–11.
+
+The 2–2–6 pattern appears eight times across 2,658 word triples in the unsolved section. The 4–2 pattern appears 49 times across 2,713 adjacent word pairs. So the first pattern is substantially more interesting, although neither proves the proposed words.
+2. The PGC/key idea
+The chat gives us several claims:
+- PGC is a key.
+- PGC is fractional or only a small part of something.
+- PGC starts the code.
+- The researcher says they found it on page 27.
+- Page 55 contains at least part of it.
+I checked page 27. Its illustration is a tree, which makes a tree-path or fraction-based interpretation worth investigating. There is also a 4–2 word-length pattern on page 27, although that alone doesn't establish KEEP IT.
+
+I tested page 27 as a possible key against page 55 using rune indices, GP prime values, prime gaps and binary-derived values. None reproduced the key values implied by both phrase candidates.
+
+I also tried the fractions 13/31, 14/31 and 22/31 from the existing Stern–Brocot/Calkin–Wilf research, converting their repeating binary expansions into 7-bit values. Those did not produce either candidate plaintext.
+3. The hexadecimal-to-7-bit idea
+This is worth recording precisely.
+
+The first eight rune values on page 55 are:
+GP decimal	Hex	7-bit binary
+79	4F	1001111
+101	65	1100101
+71	47	1000111
+31	1F	0011111
+19	13	0010011
+53	35	0110101
+61	3D	0111101
+47	2F	0101111
+Interpreting those directly as 7-bit ASCII starts:
+OeG..5=/
+Page 27's corresponding conversion also fails to produce readable text. Regrouping the hexadecimal digits into a continuous binary stream did not produce readable text either.
+
+That does not rule out binary as an intermediate key-generation step. It only rules against treating these direct conversions as the plaintext.
+4. Corrected prime-mirp results
+I also need to withdraw our earlier 19991 lead. That calculation came from incorrectly splitting words at printed line breaks, so it should not be used as evidence for page 55.
+
+With the proper boundaries, page 55 has two prime word sums:
+Word	GP sum	Result
+1	79	Prime and emirp
+6	283	Prime, but its reversal is composite
+The first produces:
+\[
+79 \rightarrow 97 \rightarrow 797
+\]
+797 is prime, and its digit sum is 23, which is the GP value of H.
+
+That's a legitimate numerical observation, but we don't yet know whether H is a plaintext character, key value or coincidence.
+5. What I would currently reconstruct
+Combining the actual chat suggestions with the page structure, this is the tentative fragment list:
+[?] [????] TO BE HEROES
+[??????] [??] [?????????????]
+[??????] KEEP IT
+[???????] [???????] [??]
+[??????] [???] [???]
+The phrase candidates give us something more useful than arbitrary guessing: they let us calculate the exact key values required by an additive GP Vigenère interpretation.
+
+For TO BE HEROES:
+28, 14, 26, 1, 7, 23, 2, 20, 13, 10
+For KEEP IT (using C as the GP equivalent for K):
+12, 19, 23, 21, 2, 2
+Neither sequence has yet been derived from page 27. That is the main missing link.
+
+My current theory: PGC may be a partial, fraction-derived key rather than the complete decryption method. The tree on page 27 and the 7-bit conversion suggestion are the most useful leads to investigate together next.
+
+Both branches of your repository remain unchanged: main at 30fe6d8 and proflapislazuli-ctrl-patch-1 at d32d2e2.
+
+Sources: Canonical rune transcription · Page 27 scan · Page 55 scan. 
+Continued from Finding Hex Dump
+
+we ran out of talking here, recap everything we have done, and tried also things we are attempting to use aswell to decode any page of lp-2
+Worked for 3m 14s
+CICADA 3301 — COMPLETE LP2 RESEARCH HANDOFF
+Research consolidated
+ No verified new decryption yet
+
+
+This is the combined record of our investigation, including Patient Zero, page 27, page 40, pages 49–55, the prime-number experiments, binary and hexadecimal theories, repository research, Discord clues, and the methods we're still trying to combine.
+
+The objective is to give another ChatGPT conversation or researcher enough context to continue without starting from scratch or repeating hundreds of experiments.
+1. What we're investigating
+11
+We're investigating Cicada 3301, particularly its second major puzzle release, Liber Primus 2 (LP2).
+
+LP2 contains 58 numbered pages, 0–57.
+
+The current established status is:
+Pages	Status
+LP2 0–55	Unsolved
+LP2 56 — AN END	Solved
+LP2 57 — PARABLE	Solved
+There is an important numbering complication: printed page 50 contains a numerical base-60 grid rather than runic text. Consequently, some canonical rune-only transcriptions use segment numbers that are one lower than the printed page numbers after page 50.
+
+In particular:
+- Printed page 55 = canonical segment 54.
+- Printed page 56 = canonical segment 55, AN END.
+- Printed page 57 = canonical segment 56, PARABLE.
+The unsolved portion contains 12,956 runes. These details are confirmed in current community research references. GitHub+3
+
+
+Our objective isn't necessarily to solve the entire book immediately. We want to recover individual words, fragments or even letters, then use recurring patterns to reconstruct the underlying cipher.
+
+We have deliberately adopted a partial-plaintext approach: retain anything that has a reproducible basis, leave unknown runes in place, and work backwards from possible plaintext.
+2. The Gematria Primus alphabet
+uncovering-cicada.wikia.com
+This is the foundation of almost everything we're testing.
+
+Gematria Primus contains 29 rune values. Each rune has:
+- A transliteration.
+- A numerical index.
+- An associated prime number.
+Rune	Transliteration	Prime
+ᚠ	F	2
+ᚢ	U	3
+ᚦ	TH	5
+ᚩ	O	7
+ᚱ	R	11
+ᚳ	C	13
+ᚷ	G	17
+ᚹ	W	19
+ᚻ	H	23
+ᚾ	N	29
+ᛁ	I	31
+ᛄ	J	37
+ᛇ	EO	41
+ᛈ	P	43
+ᛉ	X	47
+ᛋ	S	53
+ᛏ	T	59
+ᛒ	B	61
+ᛖ	E	67
+ᛗ	M	71
+ᛚ	L	73
+ᛝ	NG	79
+ᛟ	OE	83
+ᛞ	D	89
+ᚪ	A	97
+ᚫ	AE	101
+ᚣ	Y	103
+ᛡ	IA	107
+ᛠ	EA	109
+Seven of the runes have two-character transliterations. This matters when converting decoded text into ordinary English, because one rune does not always represent one Latin character.
+
+Most arithmetic cipher transformations use modulo 29.
+
+The complete alphabet and index mapping are documented in community research. GitHub+1
+
+3. Our repositories and research data
+Our main working repository is:
+cicada-01-lp2-research
+proflapislazuli-ctrl
+
+Open repository
+Current branches
+Branch	Latest checked commit
+main	30fe6d8
+proflapislazuli-ctrl-patch-1	d32d2e2
+Both branches were rechecked on December 14, 2026. No newer commits were present at the time of checking.
+Main branch
+Contains:
+- README.md
+- hthththbt — prime-mirp and Carmichael number investigation.
+Research branch: proflapislazuli-ctrl-patch-1
+Contains the much larger research collection.
+
+Important files:
+File	Purpose
+0.jpg	Patient Zero scan
+liber-primus__transcription--master.txt	Master transcription
+liber-primus__transcription--sentences.txt	Sentence-oriented transcription
+liber-primus__known-plain-text.txt	Known plaintext reference
+vGMK330j.txt	Large rune and GP numerical dataset
+interesting	Stern–Brocot, Calkin–Wilf and fraction research
+another one	Historical GP word sums and crib experiments
+byte-strings.txt	Four hexadecimal data strings
+hexi's	Large hexadecimal dump
+morse code?	Morse experiments
+nbbbbbfgb	33-line prime-proximity and Fibonacci research
+jjgjt	Geometric relationships between pages
+dgdg	Statistical/quilt interpretation
+the utuiwerjjrjke	Visual rune plotting experiments
+rtfy	Cipher and transposition discussion
+ngfgnffgf	Discussion of an alleged final-page onion/hash discovery
+LP-B_pages_54-55_full_word-sum_table.webp	Numerical table for pages 54–55
+There are also additional exploratory files, including another one, htjjyjytj65, dgdg, dgfdgfdf and y54w.
+
+Important: The README is just a description. The actual research is in the notes, transcriptions, images and datasets.
+4. Patient Zero — our original investigation
+uncovering-cicada.fandom.com
+Patient Zero is our name for LP2 page 0.
+
+Our working transcription contains:
+- 262 runes.
+- 65 word groups.
+- 12 visual lines.
+The first groups are:
+SHEOGMIAF SYENGC.
+THJGAE FJOE /
+ONTH NEWBASOEOINGU NAEGITH HBNIA /
+PBN EOJTH ANGYX BDP EIAFXGF /
+Those are transliterations, not plaintext.
+
+We also discovered that the combined opening section, pages 0–2, contains 729 runes distributed across 33 lines.
+
+This is one of our most important structural observations:
+\[
+27\times27=729
+\]
+That led us to investigate whether the three-page opening section can be represented as a 27×27 rune square.
+The 27×27 hypothesis
+We have investigated:
+- Row-major and column-major extraction.
+- Reversing the square.
+- Horizontal and vertical reflections.
+- Symmetrical rune pairing.
+- Affine coordinate transformations.
+- Matrix routes.
+- Toroidal arrangements.
+- Combining page geometry with the signed 2014 14-column route.
+- Using the square as a numerical key rather than just a reading layout.
+This is still one of our strongest structural hypotheses.
+
+However, earlier tests have not established that the square directly decrypts Patient Zero.
+
+A previous public 27×27 proposal covered only 20 of the 262 target runes, which is insufficient for a full-page explanation.
+5. Prime word sums
+Recurring research priority
+This has been one of our longest-running investigations.
+
+For every word, we add the GP prime values of its runes.
+
+We then examine:
+- Whether the sum is prime.
+- Whether reversing its digits produces another prime.
+- Whether the sum is an emirp.
+- Whether it can form a prime-mirp.
+- Its digit sum.
+- Its prime rank.
+- Its value modulo 29.
+- Whether it corresponds to another known GP rune.
+- Whether the same numerical patterns occur on solved pages.
+We initially had different reports of prime-sum counts, including 16 and 20. Those used different alphabets or calculations, so they cannot be compared directly. A clean independent recalculation using the exact GP table is still required for the full Patient Zero dataset.
+The FOLLY / WISDOM discovery
+This is one of our most interesting numerical leads.
+
+An existing research archive records the GP bot calculating:
+Word	GP sum
+FOLLY	258
+WISDOM	270
+FOLLY + WISDOM	528
+These calculations are exact.
+
+Later, Google AI reportedly mentioned historical IRC text-dump counts of 258 and 270 for folly and wisdom.
+
+We noticed the match.
+
+The historical claim has not yet been independently verified. We don't know whether the dump sizes were deliberately selected or whether the numbers are coincidental metadata.
+
+Nevertheless, the fact that these sums already appeared in an older Cicada-related discussion makes them worth investigating.
+Prime-mirps
+We also found a prime-mirp construction in the main branch.
+
+A prime-mirp is created by:
+1. Starting with a prime.
+2. Reversing its digits to get another prime.
+3. Joining the two numbers while sharing the middle digit.
+4. Checking whether the resulting palindrome is also prime.
+Example:
+113 → 311 → 11311
+All three numbers are prime.
+
+Another mathematical example:
+199 → 991 → 19991
+The resulting number has digit sum 29.
+
+This connects to the separate repository observation that a digit sum of 29 may be important.
+
+We also found a page-55 calculation:
+79 → 97 → 797
+All three numbers are prime. The final digit sum is 23, which corresponds to H in GP.
+
+This is a mathematical observation, not yet a decrypted H.
+Carmichael numbers
+We considered whether composite numbers that behave like primes under Fermat's primality test could be relevant.
+
+The idea was that perhaps LP2 uses values which appear prime under a restricted test even though they aren't genuine primes.
+
+No successful Carmichael-based plaintext extraction has been established.
+6. Binary, hexadecimal and decimal experiments
+Active research direction
+We've explored binary quite extensively.
+
+The general idea is that GP prime values may be an intermediate representation, rather than the final plaintext.
+
+Our experiments include:
+- Direct GP prime value conversion to binary.
+- Five-, six-, seven- and eight-bit representations.
+- Hexadecimal representation of individual rune values.
+- Binary-to-hexadecimal conversion.
+- Hexadecimal-to-binary conversion.
+- Reversing the bit order.
+- Inverting every bit.
+- Reversing entire streams.
+- XOR transformations.
+- Re-grouping binary streams with different offsets.
+- Interpreting resulting bytes as ASCII.
+- Interpreting numbers as coordinates or rune indexes.
+For example:
+Rune:       ᛋ
+GP value:   53
+Binary:     0110101
+Hex:        35
+We have also considered whether a numerical transformation should happen before the binary conversion.
+
+For example:
+GP prime
+   ↓
+prime difference
+   ↓
+binary
+   ↓
+hexadecimal
+   ↓
+second decoding layer
+Direct ASCII attempts did not produce readable text.
+
+That does not eliminate binary as a possible intermediate layer.
+The 7-bit theory
+A recent Discord discussion introduced the possibility of converting hexadecimal values into seven-bit binary.
+
+This is worth testing separately from converting GP primes directly into seven-bit binary.
+
+We need to distinguish:
+- Seven-bit encoding of each individual rune.
+- Converting the hexadecimal digits into bits.
+- Joining the bits into one continuous stream.
+- Regrouping that stream into seven-bit chunks.
+- Reversing individual bytes versus reversing the complete bitstream.
+These are different operations.
+7. Page 27 and the PGC theory
+A recent Discord conversation introduced a new possibility.
+
+The participant made several statements:
+p55 is pgc
+pgc is only fractional
+pgc is start of code
+pgc = key
+lots of decimal
+to be heros
+keep it
+I found it on p27
+We don't know what PGC officially stands for. The participant appears to use it as their own name for a partial code or key.
+
+Our current interpretation is:
+- Page 27 might contain a fraction or numerical key.
+- That key might only provide part of the eventual decryption.
+- Page 55 may contain the beginning or another part of the resulting code.
+- Decimal, hexadecimal and seven-bit binary may connect those pieces.
+We tested page 27 as a potential source of:
+- Rune indices.
+- GP prime values.
+- Values modulo 29.
+- Prime differences.
+- Binary values.
+- Hexadecimal-derived values.
+We compared these against the key values implied by possible page-55 plaintext fragments.
+
+No exact key match has been found.
+
+PGC is still an unexplained lead, not a known cipher or verified key.
+8. Page 55 — our newest target
+imgur.com
+Page 55 became a major target after the Discord discussions about:
+- PGC.
+- Decimal numbers.
+- The phrase KEEP IT.
+- The phrase TO BE HEROES.
+- Potential fractional keys from page 27.
+We independently checked the canonical transcription.
+
+Printed page 55 contains:
+76
+Runes
+17
+Word groups
+29
+GP alphabet size
+Word lengths
+
+1, 4, 2, 2, 6, 6, 2, 13, 6, 4, 2, 7, 7, 2, 6, 3, 3
+Candidate fragment A: TO BE HEROES
+The Discord suggestion matches words 3–5:
+Word	Runes	Length
+3	ᛋᛒ	2
+4	ᛉᛗ	2
+5	ᛋᛇᚷᛞᚦᚫ	6
+This fits:
+TO BE HEROES
+Candidate fragment B: KEEP IT
+The second suggestion matches words 10–11:
+Word	Runes	Length
+10	ᛒᚻᛇᚳ	4
+11	ᛇᛖ	2
+This fits:
+KEEP IT
+These two candidates can coexist because they don't overlap.
+
+However, both are based on word lengths only. Neither has been recovered from the rune values.
+Page 55 prime sums
+The correctly segmented GP prime word sums are:
+79, 222, 114, 118, 306, 283, 30, 596,
+365, 138, 108, 341, 291, 88, 284, 129, 159
+The first word sum, 79, produces our prime-mirp construction:
+79 → 97 → 797
+Its digit sum is 23, corresponding to H.
+
+The proposed plaintext phrases also have numerical implications. Under an additive GP Vigenère assumption, TO BE HEROES would require the key segment:
+28, 14, 26, 1, 7, 23, 2, 20, 13, 10
+That key has not been derived from page 27 or any other tested sequence.
+
+We tested:
+- DIVINITY.
+- FIRFUMFERENFE.
+- CIRCUMFERENCE.
+- PGC.
+- PGCLW.
+- TRUST.
+- KEEPIT.
+- TOBEHEROES.
+- Prime and prime-totient key streams.
+- Binary-derived key streams.
+None produced a verified continuous translation.
+
+These phrases should remain in the hypothesis list, not be entered into the plaintext as confirmed words.
+9. Page 40 — Stern–Brocot and Calkin–Wilf trees
+x.com
+This is another major research direction.
+
+We noticed spiral artwork on page 40 and investigated whether its directions could form paths through two mathematical fraction trees:
+- Stern–Brocot tree.
+- Calkin–Wilf tree.
+A path is represented using L and R.
+
+We investigated several fractions:
+Fraction	Research connection
+13/31	Binary and circular-dot pattern
+14/31	Spiral direction
+22/31	Central dotted structure
+29/16	Mirrored tree interpretation
+The original research connected these values to binary, decimal and GP values.
+The 4F79 result
+One proposed construction was:
+1033 → decimal 79 → hex 4F
+3301 → decimal 121 → hex 79
+
+Combined:
+
+4F79
+The resulting binary is:
+0100111101111001
+Removing a leading bit and interpreting the remainder as a Calkin–Wilf path produced a sequence whose first eight directions match a spiral path observed in the page 40 artwork.
+
+Another proposed extraction produced:
+61 → B
+103 → Y
+67 → E
+Giving:
+BYE
+This is interesting, especially because the artwork appears close to the end of the book.
+
+However, the construction includes choices about reversing and inverting paths.
+
+An independent review also identified mathematical errors in some of the original continued-fraction calculations. The corrected value for one of the relevant mirrored paths is 29/16, rather than 19/16.
+
+Current verdict: page 40's fraction-tree connection is promising artwork analysis, but it has not decrypted the surrounding text.
+
+The next important step is to establish one fixed path-reading rule and test it as a key against the actual page-40 runes.
+10. Page 0–2 prime proximity, Fibonacci and 137
+Another repository experiment investigates the line lengths of pages 0–2.
+
+There are 33 lines, with the following rune counts:
+20,23,19,22,24,21,21,23,23,20,23,
+23,24,23,23,21,23,23,22,21,21,21,
+21,23,21,24,22,25,23,21,24,22,19
+The experiment finds the nearest primes and calculates their distances.
+
+One unusual choice is treating 1 as prime in the later sequence. This is not standard mathematical primality, but it was adopted because of the proposed Euler-totient connection.
+
+The resulting investigation produced:
+Numerical sequence
+1618
+Golden-ratio-related decimal value
+First Fibonacci parity sequence
+
+11011011011
+1755
+Its decimal value
+Difference
+\(1755-1618=137\)137
+A prime number and the 33rd prime.
+Additional experiments:
+- Subtracting Fibonacci parity binary values produces 137 again.
+- Adding them produces 3373.
+- 3373 is an emirp.
+- 137 is the 33rd prime.
+- 221E was connected to the infinity/Möbius symbol in Unicode.
+- 809 appears as half of 1618 in an alternative extraction.
+The number 3373 and its reverse 3733 have also been investigated.
+
+These could be useful as a running key, but the full mapping from the line lengths into the rune stream has not been established.
+11. Geometric relationships between other LP2 pages
+We've also been examining pages outside the opening and the ending.
+Pages 30–32
+The repository contains a discussion about numerical coincidences involving:
+- A 563 × 569 image.
+- GP row and column sums on page 32.
+- An OutGuess payload of 1,136 bytes.
+- A 5×5 subgrid circumference.
+A researcher suggested that other pages could be rearranged into square or cube layouts.
+Pages 54–55
+Another researcher proposed arranging the pages as an 8×8 structure:
+\[
+8\times8=64
+\]
+The idea was to account for the word count and remove red runes.
+
+This is a structural theory, not yet a working cipher.
+Pages 49–51
+These pages contain the numerical grid that appears in our byte-strings.txt research.
+
+We have attempted to treat this grid as:
+- A clock.
+- A repeating keystream.
+- An XOR mask.
+- A transition table.
+- A spatial key.
+- Feistel round-function material.
+None of these produced verified plaintext on Patient Zero.
+12. Historical and known cipher methods we've tested
+We used solved pages as reference material, not just as reading exercises.
+
+Here are the important known methods:
+Solved section	Known method
+A WARNING	Atbash / reversed Gematria
+WELCOME / WISDOM	Vigenère, key DIVINITY
+A KOAN / INSTRUCTION	Atbash followed by +3
+THE I	Vigenère, FIRFUMFERENFE
+AN END	Prime-totient keystream
+PARABLE	Direct transliteration
+An important detail is that the rune ᚠ (F) acts as an interrupter on certain solved pages. It may be left unenciphered and may not consume a key position. This behaviour has to be reproduced correctly. GitHub+2
+
+
+We tested known methods directly on Patient Zero and other unsolved sections:
+- Atbash.
+- Caesar shifts.
+- Atbash plus shifts.
+- Vigenère with DIVINITY.
+- Vigenère with FIRFUMFERENFE.
+- Prime-totient sequences.
+- F-interrupter rules.
+- Different key reset and continuity conventions.
+These did not provide a verified Patient Zero translation.
+13. The wider technical experiments
+This is probably the most important section for preventing future researchers from repeating work unnecessarily.
+
+Our longer Patient Zero research report describes many experiments. They include:
+Experiment	What was tested	Result
+Homophonic substitution	Modern English, Latin and Old English	No readable plaintext
+Chained homophones	Lagged additions and differences	Matches shuffle levels
+Ternary transposition	Six-digit ternary routes and differences	No readable text
+27×27 mirrored layout	Symmetry, affine routes and reversals	No useful continuation
+Binary radix	Base 27, 28, 29 and byte streams	No recognized data
+Word-period signatures	Repeated rune relationships at lags 4–7	No confirmed language
+LP1 word pointers	Absolute and moving references into solved text	No continued plaintext
+31-bit seeds	Generator states, clocks and reductions	Anchors fit, continuation fails
+Affine recurrences	Different recurrence orders	No matching plaintext
+Vowel-dependent clocks	Periodic keys driven by plaintext vowels	No convincing solution
+Rune poem autokey	Old English stanza selection	No readable continuation
+Adjacency suppression	Missing identical adjacent runes	Suppression hypothesis not predictive
+Differential transformations	Difference layers and symbol relabellings	English frequency insufficient
+Signed 2014 route	Historical 14-column permutation	No plaintext
+Bar geometry	4:6:9 width ratios	No usable keystream
+Mixed-shift models	Previous plaintext/ciphertext-dependent shifts	No reliable words
+Fixed word geometry	Word lengths and separator-indexed shifts	No convincing prediction
+Nine-sided cube	Permutations, reflections and shears	Shuffled controls comparable
+End-page numerical keys	P56 and P57 material	No opening-page plaintext
+Roots cube	Pages 8–14 and 1729 rune count	No viable key
+P15 square Hill cipher	Fibonacci-derived 4×4 matrix	No readable result
+P15 matrix powers	Transition indices and matrix projections	No plaintext
+Base-60 grid	Pages 49–51 as a 256-byte key	No readable output
+Grid XOR	Involutive XOR on 29 or 28 symbols	No lexical plaintext
+Grid Feistel	Grid-derived round functions	No coherent text
+Lag-5/6 echoes	Repeated rune relationships	Interesting statistics, no translation
+Affine lag-6 orbit	\(T(x)=24-2x\pmod{29}\)	No English output
+GIMP Dissolve	Application-default random-field extraction	No plaintext
+An important distinction: several methods correctly recovered artificially planted test messages. That proves those programs can find a known key in synthetic data. It does not prove they found the real LP2 key.
+
+The actual manuscript candidates generally failed continuation checks or performed similarly to shuffled controls.
+
+We have no confirmed plaintext from those tests.
+14. Other theories we've considered
+These are worth keeping in the historical record, although they are not current priorities.
+Morse code
+We investigated:
+- Rune spacing.
+- Line spacing.
+- Dot group sizes.
+- Word lengths.
+- Numerical values converted to Morse.
+The repository includes a morse code? note.
+
+There was also an observation of 158 ordered dot groups of sizes 1, 4 and 13 across the first three pages, with some single-rune groups.
+
+No convincing Morse transcription has emerged.
+Russian and Orthodox symbols
+You identified the side symbols on Patient Zero as an inverted Russian Orthodox cross.
+
+We considered whether the marginal material could be Russian text or a Russian-related encryption system.
+
+We ultimately decided not to force a Russian cipher onto the main rune ciphertext.
+
+No confirmed Russian-language decryption has been found.
+Shape and image-based extraction
+We plotted rune groups as connected line sequences and converted red dot positions into grid images.
+
+One visual result resembled an animal or turtle.
+
+However, shuffled controls produced similar appearances, so the animal interpretation was not reliable.
+LP as a quilt
+A researcher proposed interpreting Liber Primus as a quilt of repeated structures, where solved pages might provide statistical clues for unsolved pages.
+
+We have also considered:
+- Frequency distributions.
+- Repeated GP value sequences.
+- Page-to-page numerical relationships.
+- Shared word sums.
+- Repeated rune patterns.
+This remains a useful research philosophy rather than an established decoding method.
+15. Our current most important leads
+Here is how I would prioritise the research now.
+1. GP prime word sums
+High priority
+Recalculate and compare word sums across solved and unsolved pages. Investigate FOLLY 258, WISDOM 270, prime-mirps and digit sums.
+2. The 27×27 opening square
+High priority
+Investigate whether its structure determines extraction order, key order or a binary representation of pages 0–2.
+3. Binary → hexadecimal → another layer
+High priority
+Test consistent seven-bit groupings, hex conversion, offsets and second-layer transformations.
+4. Page 27 → PGC → Page 55
+New lead
+Investigate the fractional key claim, decimal-heavy values and the possible relationship between the pages.
+5. Page 40 fraction trees
+Active theory
+Formalise the Stern–Brocot/Calkin–Wilf paths and test fractions 14/31, 22/31 and 29/16 as fixed keys.
+6. Fibonacci / 137
+Active theory
+Investigate whether the 33-line prime-proximity sequence produces a reproducible running key.
+7. Page 54–55 geometry
+Supporting theory
+Test the proposed 8×8 word arrangement and compare it with the GP sum table.
+16. What we should not forget
+There have been several corrections during this investigation.
+
+Page numbering: Printed page 50 is the numerical grid. Do not accidentally call printed page 55 segment 55. It is segment 54.
+
+Prime-mirp: 19991 is a mathematically valid prime-mirp construction with digit sum 29, but its attribution to page 55 was withdrawn. The current page-55 example is 79 → 97 → 797, giving digit sum 23.
+
+Page-55 cribs: TO BE HEROES and KEEP IT match word lengths only. Neither is a verified plaintext translation.
+
+FOLLY/WISDOM: The GP sums 258 and 270 are confirmed arithmetic. The claimed IRC dump sizes and their historical significance are not yet independently established.
+
+PGC: This is an informal label from the Discord discussion, not a recognised cipher name. Its meaning and fractional key are unresolved.
+
+27×27: The equality \(27^2=729\) is a genuine observation, but it doesn't prove that the square is the decoding mechanism.
+
+Positive controls: Recovering planted messages is not the same as solving the real manuscript.
+17. What the next researcher should actually do
+My recommended continuation order is:
+1. Start with the canonical rune transcriptions and known plaintext. Confirm every page index before doing arithmetic.
+2. Build one consistent GP numerical dataset containing every word, rune position, sum, line boundary and page boundary.
+3. Compare the numerical output across solved pages and unsolved pages, especially pages 0–2 and 27, 40, 49–55.
+4. Test the PGC/fraction hypothesis as an actual key-generation process, not simply as a word search.
+5. Test the seven-bit and hexadecimal proposals on the exact same source data, using the same defined bit width and alignment.
+6. Try to recover partial plaintext, but preserve all undecoded runes.
+7. Use the solved pages as controls and require the method to predict ciphertext that wasn't used to invent the key.
+Essential working philosophy
+We want a method that explains the whole page, not a set of unrelated numerical coincidences.
+
+Every experiment should record:
+- Exact ciphertext input.
+- Rune positions.
+- Mathematical transformation.
+- Key or extraction sequence.
+- Output.
+- Positive control.
+- Shuffled or negative control.
+- Whether the method predicts untouched text.
+A candidate word should never become confirmed simply because its length or prime sum looks interesting.
+18. Reference links for continuing the hunt
+Our research
+- Our GitHub repository
+- Patch branch
+- Prime-mirp note
+- Page 40 fraction-tree research
+- Byte strings
+External research
+- Canonical GP rune transcription
+- LP2 page numbering clarification
+- Solved pages and interrupter rules
+- Current unsolved LP2 tracker
+- Complete Cicada archive
+- Rune Word Utility
+Final status
+0
+Verified new LP2 plaintext pages recovered by our investigation
+Known original solved pages
+2
+AN END and PARABLE, already solved in the wider Cicada research community.
+Most important active theories
+- GP prime values and word sums.
+- 27×27 rune square.
+- Binary and hexadecimal layers.
+- Fraction-derived keys.
+- Prime-mirp and Fibonacci relationships.
+- Partial plaintext reconstruction.
+The overall objective remains the same: uncover the actual transformation behind LP2, even if the first result is only one reliable word.
+
+We have a substantial collection of numerical observations, working transcriptions, historical cribs, image data and failed cryptanalytic experiments. The next conversation should continue from these findings, not discard them or start Patient Zero from scratch.
